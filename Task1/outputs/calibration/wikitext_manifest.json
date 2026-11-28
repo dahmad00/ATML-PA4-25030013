@@ -1,0 +1,12 @@
+{
+  "path": "../atml-pa4-datasets/data/public_locked/wikitext2_test_windows_locked.jsonl.gz",
+  "sha256": "e2bdc165348e3c52536799605120092af6cb281b6059bd9f1ce34606957aed41",
+  "spec": {
+    "manifest": "data/public_locked/wikitext2_test_windows_locked.jsonl.gz",
+    "dataset": "Salesforce/wikitext",
+    "subset": "wikitext-2-raw-v1",
+    "split": "test"
+  },
+  "seed": 6304,
+  "rows": 437
+}

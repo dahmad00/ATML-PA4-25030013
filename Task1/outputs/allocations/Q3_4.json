@@ -1,0 +1,4577 @@
+{
+  "total_packed_bytes": 1153014784,
+  "uncompressed_bytes": 467037184,
+  "budget": {
+    "budget_bytes": 1153358848,
+    "packed_bytes": 1153014784,
+    "unused_bytes": 344064,
+    "upgrades": [
+      {
+        "projection": "model.layers.21.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.24705323908881086,
+        "gain_per_byte": 5.026311016618059e-06
+      },
+      {
+        "projection": "model.layers.20.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.21850579606764287,
+        "gain_per_byte": 4.445511801506406e-06
+      },
+      {
+        "projection": "model.layers.0.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.19043692289570438,
+        "gain_per_byte": 3.8744491149028395e-06
+      },
+      {
+        "projection": "model.layers.19.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.1706014977017663,
+        "gain_per_byte": 3.4708963562371074e-06
+      },
+      {
+        "projection": "model.layers.22.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.1668883667208511,
+        "gain_per_byte": 3.3953525130381492e-06
+      },
+      {
+        "projection": "model.layers.4.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.16271036577965192,
+        "gain_per_byte": 3.310350866285236e-06
+      },
+      {
+        "projection": "model.layers.3.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.15450175860670237,
+        "gain_per_byte": 3.143346325819954e-06
+      },
+      {
+        "projection": "model.layers.6.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.15281581385529927,
+        "gain_per_byte": 3.109045692043035e-06
+      },
+      {
+        "projection": "model.layers.5.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.15206678887916947,
+        "gain_per_byte": 3.093806739891957e-06
+      },
+      {
+        "projection": "model.layers.0.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.15023267548777752,
+        "gain_per_byte": 3.056491607417349e-06
+      },
+      {
+        "projection": "model.layers.17.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.14700572289642527,
+        "gain_per_byte": 2.99083908887584e-06
+      },
+      {
+        "projection": "model.layers.16.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.14524204476748317,
+        "gain_per_byte": 2.954956965484277e-06
+      },
+      {
+        "projection": "model.layers.23.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.1446202713028965,
+        "gain_per_byte": 2.9423069519632265e-06
+      },
+      {
+        "projection": "model.layers.24.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.14457485707788426,
+        "gain_per_byte": 2.941382997190028e-06
+      },
+      {
+        "projection": "model.layers.2.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.14059679155785568,
+        "gain_per_byte": 2.860449046994134e-06
+      },
+      {
+        "projection": "model.layers.15.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.13985954946321286,
+        "gain_per_byte": 2.8454498181806e-06
+      },
+      {
+        "projection": "model.layers.10.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.13657021257840302,
+        "gain_per_byte": 2.7785280879395146e-06
+      },
+      {
+        "projection": "model.layers.25.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.13540133153489084,
+        "gain_per_byte": 2.7547471422300382e-06
+      },
+      {
+        "projection": "model.layers.26.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.13373051484127907,
+        "gain_per_byte": 2.720754289576804e-06
+      },
+      {
+        "projection": "model.layers.7.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.13329654124446821,
+        "gain_per_byte": 2.7119250741468958e-06
+      },
+      {
+        "projection": "model.layers.14.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.13296162635090414,
+        "gain_per_byte": 2.7051112131938503e-06
+      },
+      {
+        "projection": "model.layers.27.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.12962288440191158,
+        "gain_per_byte": 2.637184334348787e-06
+      },
+      {
+        "projection": "model.layers.8.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.12731514585500317,
+        "gain_per_byte": 2.5902332734172193e-06
+      },
+      {
+        "projection": "model.layers.11.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.1270032529778783,
+        "gain_per_byte": 2.583887796587693e-06
+      },
+      {
+        "projection": "model.layers.18.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.1263281528245839,
+        "gain_per_byte": 2.5701528488074524e-06
+      },
+      {
+        "projection": "model.layers.1.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.11746350956627061,
+        "gain_per_byte": 2.389801220016899e-06
+      },
+      {
+        "projection": "model.layers.9.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.11693291132281068,
+        "gain_per_byte": 2.3790061711183814e-06
+      },
+      {
+        "projection": "model.layers.25.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.11634437356011594,
+        "gain_per_byte": 2.3670323396833485e-06
+      },
+      {
+        "projection": "model.layers.12.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.1136123407346844,
+        "gain_per_byte": 2.3114489895565673e-06
+      },
+      {
+        "projection": "model.layers.13.self_attn.v_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.10874553434023491,
+        "gain_per_byte": 2.212433559981993e-06
+      },
+      {
+        "projection": "model.layers.24.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.10592716095367999,
+        "gain_per_byte": 2.1550936066422524e-06
+      },
+      {
+        "projection": "model.layers.27.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.0996774307981077,
+        "gain_per_byte": 2.0279425211203554e-06
+      },
+      {
+        "projection": "model.layers.22.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.09808653304632349,
+        "gain_per_byte": 1.9955756235010477e-06
+      },
+      {
+        "projection": "model.layers.21.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.09763146892916347,
+        "gain_per_byte": 1.986317320336171e-06
+      },
+      {
+        "projection": "model.layers.26.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.09755924642434075,
+        "gain_per_byte": 1.984847949713964e-06
+      },
+      {
+        "projection": "model.layers.23.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.09744013914890108,
+        "gain_per_byte": 1.9824247059916397e-06
+      },
+      {
+        "projection": "model.layers.20.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.09289465536027453,
+        "gain_per_byte": 1.8899466015680852e-06
+      },
+      {
+        "projection": "model.layers.5.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.09029518951735839,
+        "gain_per_byte": 1.8370603336051105e-06
+      },
+      {
+        "projection": "model.layers.6.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.08822065361705972,
+        "gain_per_byte": 1.7948537926647892e-06
+      },
+      {
+        "projection": "model.layers.4.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.08602544576343739,
+        "gain_per_byte": 1.7501921745491005e-06
+      },
+      {
+        "projection": "model.layers.12.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.08569869291967015,
+        "gain_per_byte": 1.7435443709242789e-06
+      },
+      {
+        "projection": "model.layers.17.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.08156935023514386,
+        "gain_per_byte": 1.6595326789376599e-06
+      },
+      {
+        "projection": "model.layers.19.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.08008468810322651,
+        "gain_per_byte": 1.6293271505376487e-06
+      },
+      {
+        "projection": "model.layers.18.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.0772484863507338,
+        "gain_per_byte": 1.5716244781643432e-06
+      },
+      {
+        "projection": "model.layers.2.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.07706271744919625,
+        "gain_per_byte": 1.5678450001870982e-06
+      },
+      {
+        "projection": "model.layers.16.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.07672420126986859,
+        "gain_per_byte": 1.560957870887626e-06
+      },
+      {
+        "projection": "model.layers.9.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.07457403087459943,
+        "gain_per_byte": 1.5172125422078335e-06
+      },
+      {
+        "projection": "model.layers.14.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.07337646701553979,
+        "gain_per_byte": 1.4928480431221475e-06
+      },
+      {
+        "projection": "model.layers.8.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.07324364649046812,
+        "gain_per_byte": 1.4901458026218285e-06
+      },
+      {
+        "projection": "model.layers.10.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.07040895827133552,
+        "gain_per_byte": 1.4324739231635644e-06
+      },
+      {
+        "projection": "model.layers.15.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.06796435947588275,
+        "gain_per_byte": 1.3827384333472239e-06
+      },
+      {
+        "projection": "model.layers.3.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.06398874366895387,
+        "gain_per_byte": 1.3018543226919324e-06
+      },
+      {
+        "projection": "model.layers.7.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.06249127524858239,
+        "gain_per_byte": 1.271388249686328e-06
+      },
+      {
+        "projection": "model.layers.1.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.06233988984857519,
+        "gain_per_byte": 1.2683083058385253e-06
+      },
+      {
+        "projection": "model.layers.13.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.062285470124415813,
+        "gain_per_byte": 1.2672011337161421e-06
+      },
+      {
+        "projection": "model.layers.11.self_attn.k_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 49152,
+        "predicted_gain": 0.061986373894890034,
+        "gain_per_byte": 1.2611160053485115e-06
+      },
+      {
+        "projection": "model.layers.15.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.31797782740704345,
+        "gain_per_byte": 1.0782125766569128e-06
+      },
+      {
+        "projection": "model.layers.22.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.05130015237382312,
+        "gain_per_byte": 1.0437042719283676e-06
+      },
+      {
+        "projection": "model.layers.16.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.3043096090760795,
+        "gain_per_byte": 1.031865807685274e-06
+      },
+      {
+        "projection": "model.layers.21.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.04824031321618404,
+        "gain_per_byte": 9.814516848995777e-07
+      },
+      {
+        "projection": "model.layers.20.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.04779840338028431,
+        "gain_per_byte": 9.724610062720602e-07
+      },
+      {
+        "projection": "model.layers.10.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.28581909229548863,
+        "gain_per_byte": 9.69167386527129e-07
+      },
+      {
+        "projection": "model.layers.24.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.046024437078121684,
+        "gain_per_byte": 9.363695694604835e-07
+      },
+      {
+        "projection": "model.layers.19.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.2744016749051663,
+        "gain_per_byte": 9.304527279499183e-07
+      },
+      {
+        "projection": "model.layers.14.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.27406913653371273,
+        "gain_per_byte": 9.293251428687633e-07
+      },
+      {
+        "projection": "model.layers.23.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.04444387472611229,
+        "gain_per_byte": 9.042129460878965e-07
+      },
+      {
+        "projection": "model.layers.18.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.2591457361231341,
+        "gain_per_byte": 8.787222497664865e-07
+      },
+      {
+        "projection": "model.layers.12.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.24969679965170832,
+        "gain_per_byte": 8.466823989926091e-07
+      },
+      {
+        "projection": "model.layers.20.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.24570382248390354,
+        "gain_per_byte": 8.331428442515175e-07
+      },
+      {
+        "projection": "model.layers.5.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.23542603412792626,
+        "gain_per_byte": 7.982924876842117e-07
+      },
+      {
+        "projection": "model.layers.11.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.22972132657761402,
+        "gain_per_byte": 7.789487256456639e-07
+      },
+      {
+        "projection": "model.layers.19.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.037948920511306494,
+        "gain_per_byte": 7.720727643088072e-07
+      },
+      {
+        "projection": "model.layers.17.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.21645301010821633,
+        "gain_per_byte": 7.339579607076563e-07
+      },
+      {
+        "projection": "model.layers.0.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.03544321060581309,
+        "gain_per_byte": 7.210939657758197e-07
+      },
+      {
+        "projection": "model.layers.9.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.21145768988138744,
+        "gain_per_byte": 7.170196190096959e-07
+      },
+      {
+        "projection": "model.layers.8.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.21022302368908735,
+        "gain_per_byte": 7.128330610117165e-07
+      },
+      {
+        "projection": "model.layers.7.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.2051737475958493,
+        "gain_per_byte": 6.957117634950402e-07
+      },
+      {
+        "projection": "model.layers.25.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.03346062067887323,
+        "gain_per_byte": 6.807580704523363e-07
+      },
+      {
+        "projection": "model.layers.22.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.1952489609474639,
+        "gain_per_byte": 6.620583799488116e-07
+      },
+      {
+        "projection": "model.layers.27.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.03197113567304617,
+        "gain_per_byte": 6.504544204314407e-07
+      },
+      {
+        "projection": "model.layers.5.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.03101652885190418,
+        "gain_per_byte": 6.310328949362016e-07
+      },
+      {
+        "projection": "model.layers.26.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.03089323359718641,
+        "gain_per_byte": 6.285244465573407e-07
+      },
+      {
+        "projection": "model.layers.13.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.1841343305512284,
+        "gain_per_byte": 6.243704242324097e-07
+      },
+      {
+        "projection": "model.layers.6.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.0304788705729431,
+        "gain_per_byte": 6.200942092477031e-07
+      },
+      {
+        "projection": "model.layers.4.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.18062642838010276,
+        "gain_per_byte": 6.124756821699448e-07
+      },
+      {
+        "projection": "model.layers.4.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02977252724956441,
+        "gain_per_byte": 6.057236175448489e-07
+      },
+      {
+        "projection": "model.layers.0.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.029487507261461005,
+        "gain_per_byte": 5.99924871042094e-07
+      },
+      {
+        "projection": "model.layers.3.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.029025617319951146,
+        "gain_per_byte": 5.905276961253081e-07
+      },
+      {
+        "projection": "model.layers.2.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.17134252641611689,
+        "gain_per_byte": 5.809954373376359e-07
+      },
+      {
+        "projection": "model.layers.15.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.027981412356094026,
+        "gain_per_byte": 5.692832917499598e-07
+      },
+      {
+        "projection": "model.layers.3.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.16646064676405156,
+        "gain_per_byte": 5.644417547066636e-07
+      },
+      {
+        "projection": "model.layers.6.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.16617825144658324,
+        "gain_per_byte": 5.634841967996665e-07
+      },
+      {
+        "projection": "model.layers.16.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02733249945316913,
+        "gain_per_byte": 5.560811249424058e-07
+      },
+      {
+        "projection": "model.layers.17.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.027278589021736046,
+        "gain_per_byte": 5.549843144070647e-07
+      },
+      {
+        "projection": "model.layers.25.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.16110117094730347,
+        "gain_per_byte": 5.462686189348127e-07
+      },
+      {
+        "projection": "model.layers.24.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.15764200259876088,
+        "gain_per_byte": 5.345391255654598e-07
+      },
+      {
+        "projection": "model.layers.10.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.0262069141434558,
+        "gain_per_byte": 5.331810331920532e-07
+      },
+      {
+        "projection": "model.layers.2.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02600876534032997,
+        "gain_per_byte": 5.29149685472208e-07
+      },
+      {
+        "projection": "model.layers.7.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02546413708498458,
+        "gain_per_byte": 5.180691952511511e-07
+      },
+      {
+        "projection": "model.layers.20.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.1519132282590318,
+        "gain_per_byte": 5.151137568462179e-07
+      },
+      {
+        "projection": "model.layers.14.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02517799234024668,
+        "gain_per_byte": 5.122475655160865e-07
+      },
+      {
+        "projection": "model.layers.22.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.15104297387403434,
+        "gain_per_byte": 5.121628617147974e-07
+      },
+      {
+        "projection": "model.layers.21.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.1506254471155908,
+        "gain_per_byte": 5.107470944403442e-07
+      },
+      {
+        "projection": "model.layers.11.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.024584491287213302,
+        "gain_per_byte": 5.001727556806091e-07
+      },
+      {
+        "projection": "model.layers.8.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02433878576510627,
+        "gain_per_byte": 4.95173864036179e-07
+      },
+      {
+        "projection": "model.layers.23.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.14381152388338964,
+        "gain_per_byte": 4.87642157265183e-07
+      },
+      {
+        "projection": "model.layers.18.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.023058241596224164,
+        "gain_per_byte": 4.6912112622526377e-07
+      },
+      {
+        "projection": "model.layers.25.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.022542601194737097,
+        "gain_per_byte": 4.5863039540073846e-07
+      },
+      {
+        "projection": "model.layers.26.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.13453283856451093,
+        "gain_per_byte": 4.56179601252275e-07
+      },
+      {
+        "projection": "model.layers.0.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.13213565298142896,
+        "gain_per_byte": 4.480511236620719e-07
+      },
+      {
+        "projection": "model.layers.27.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.021989147807064326,
+        "gain_per_byte": 4.4737035740283864e-07
+      },
+      {
+        "projection": "model.layers.9.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02185034261920446,
+        "gain_per_byte": 4.4454635862639285e-07
+      },
+      {
+        "projection": "model.layers.1.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.021760395031349578,
+        "gain_per_byte": 4.4271637026671506e-07
+      },
+      {
+        "projection": "model.layers.17.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.1299259341316559,
+        "gain_per_byte": 4.4055831614737923e-07
+      },
+      {
+        "projection": "model.layers.26.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.02160884888257115,
+        "gain_per_byte": 4.396331559767894e-07
+      },
+      {
+        "projection": "model.layers.16.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.1294341499339117,
+        "gain_per_byte": 4.388907536279015e-07
+      },
+      {
+        "projection": "model.layers.13.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.021522061410886133,
+        "gain_per_byte": 4.3786746034517687e-07
+      },
+      {
+        "projection": "model.layers.27.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.12879664039444605,
+        "gain_per_byte": 4.3672905949722644e-07
+      },
+      {
+        "projection": "model.layers.19.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.12727692320519576,
+        "gain_per_byte": 4.3157593860268743e-07
+      },
+      {
+        "projection": "model.layers.24.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.020944037613938267,
+        "gain_per_byte": 4.261075360908664e-07
+      },
+      {
+        "projection": "model.layers.12.self_attn.v_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.020492692767432208,
+        "gain_per_byte": 4.169249016811566e-07
+      },
+      {
+        "projection": "model.layers.24.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.121426407932372,
+        "gain_per_byte": 4.11737765612698e-07
+      },
+      {
+        "projection": "model.layers.12.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.11935433324135114,
+        "gain_per_byte": 4.0471168769446866e-07
+      },
+      {
+        "projection": "model.layers.18.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.11862146815698157,
+        "gain_per_byte": 4.022266579758761e-07
+      },
+      {
+        "projection": "model.layers.23.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01935192902599681,
+        "gain_per_byte": 3.9371600394687517e-07
+      },
+      {
+        "projection": "model.layers.22.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01905381379330668,
+        "gain_per_byte": 3.8765083401095946e-07
+      },
+      {
+        "projection": "model.layers.14.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.11384565680340031,
+        "gain_per_byte": 3.8603263618774517e-07
+      },
+      {
+        "projection": "model.layers.21.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.11273426379650793,
+        "gain_per_byte": 3.822640780860322e-07
+      },
+      {
+        "projection": "model.layers.10.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.11070961660950948,
+        "gain_per_byte": 3.753988193410559e-07
+      },
+      {
+        "projection": "model.layers.8.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.10930731975724753,
+        "gain_per_byte": 3.706438522584619e-07
+      },
+      {
+        "projection": "model.layers.20.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01779110713726788,
+        "gain_per_byte": 3.6196100132787843e-07
+      },
+      {
+        "projection": "model.layers.21.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.0177044142513472,
+        "gain_per_byte": 3.601972300485677e-07
+      },
+      {
+        "projection": "model.layers.5.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.017614016641967375,
+        "gain_per_byte": 3.5835808597752634e-07
+      },
+      {
+        "projection": "model.layers.9.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.1049870002673152,
+        "gain_per_byte": 3.5599433141857635e-07
+      },
+      {
+        "projection": "model.layers.13.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.10390186903926177,
+        "gain_per_byte": 3.5231482285990994e-07
+      },
+      {
+        "projection": "model.layers.6.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01727976054303828,
+        "gain_per_byte": 3.5155762823564206e-07
+      },
+      {
+        "projection": "model.layers.12.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.016902103858915135,
+        "gain_per_byte": 3.4387418332753774e-07
+      },
+      {
+        "projection": "model.layers.11.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0998000863367305,
+        "gain_per_byte": 3.3840632574032425e-07
+      },
+      {
+        "projection": "model.layers.1.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.09668415132637462,
+        "gain_per_byte": 3.278406823946622e-07
+      },
+      {
+        "projection": "model.layers.4.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.09563973060133868,
+        "gain_per_byte": 3.2429921672003404e-07
+      },
+      {
+        "projection": "model.layers.2.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.09428470251037999,
+        "gain_per_byte": 3.1970453053921165e-07
+      },
+      {
+        "projection": "model.layers.4.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.015546839342808885,
+        "gain_per_byte": 3.1630125616066256e-07
+      },
+      {
+        "projection": "model.layers.19.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.015076221086041088,
+        "gain_per_byte": 3.0672650321535417e-07
+      },
+      {
+        "projection": "model.layers.17.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01457889344527026,
+        "gain_per_byte": 2.966083464613904e-07
+      },
+      {
+        "projection": "model.layers.16.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01440517278378571,
+        "gain_per_byte": 2.930739905555361e-07
+      },
+      {
+        "projection": "model.layers.18.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.014248099173255792,
+        "gain_per_byte": 2.898783197683877e-07
+      },
+      {
+        "projection": "model.layers.2.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01423769111004482,
+        "gain_per_byte": 2.896665671802739e-07
+      },
+      {
+        "projection": "model.layers.23.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.08520073222818468,
+        "gain_per_byte": 2.889022224534257e-07
+      },
+      {
+        "projection": "model.layers.25.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.08419387199962308,
+        "gain_per_byte": 2.854881184883053e-07
+      },
+      {
+        "projection": "model.layers.5.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0839999005280617,
+        "gain_per_byte": 2.8483039187303906e-07
+      },
+      {
+        "projection": "model.layers.8.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.01394229022326225,
+        "gain_per_byte": 2.836566207532196e-07
+      },
+      {
+        "projection": "model.layers.9.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.013605436809962687,
+        "gain_per_byte": 2.768033205151914e-07
+      },
+      {
+        "projection": "model.layers.27.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.08051834151078195,
+        "gain_per_byte": 2.730249752834132e-07
+      },
+      {
+        "projection": "model.layers.14.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.013397380089943105,
+        "gain_per_byte": 2.725703957101055e-07
+      },
+      {
+        "projection": "model.layers.7.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.07740581610097877,
+        "gain_per_byte": 2.624708933545558e-07
+      },
+      {
+        "projection": "model.layers.3.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.07654738221241075,
+        "gain_per_byte": 2.595600796590534e-07
+      },
+      {
+        "projection": "model.layers.10.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.012643848111546474,
+        "gain_per_byte": 2.5723974836316885e-07
+      },
+      {
+        "projection": "model.layers.15.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.012064649566887846,
+        "gain_per_byte": 2.4545592380549817e-07
+      },
+      {
+        "projection": "model.layers.13.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.011792313435470478,
+        "gain_per_byte": 2.399152310276383e-07
+      },
+      {
+        "projection": "model.layers.6.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.07042745538410132,
+        "gain_per_byte": 2.38808374647696e-07
+      },
+      {
+        "projection": "model.layers.7.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.011728178327621004,
+        "gain_per_byte": 2.3861039891807054e-07
+      },
+      {
+        "projection": "model.layers.3.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.011644267787912464,
+        "gain_per_byte": 2.3690323461735971e-07
+      },
+      {
+        "projection": "model.layers.1.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.06931064644383768,
+        "gain_per_byte": 2.350214519715633e-07
+      },
+      {
+        "projection": "model.layers.1.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.011126385506080617,
+        "gain_per_byte": 2.2636689262045527e-07
+      },
+      {
+        "projection": "model.layers.11.self_attn.k_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 49152,
+        "predicted_gain": 0.011012559553098867,
+        "gain_per_byte": 2.2405109767860651e-07
+      },
+      {
+        "projection": "model.layers.26.self_attn.o_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.06424794676690919,
+        "gain_per_byte": 2.1785463720333248e-07
+      },
+      {
+        "projection": "model.layers.15.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.05781971930062037,
+        "gain_per_byte": 1.9605753343580583e-07
+      },
+      {
+        "projection": "model.layers.16.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.05586622211470091,
+        "gain_per_byte": 1.894335331037764e-07
+      },
+      {
+        "projection": "model.layers.10.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.05176516566884923,
+        "gain_per_byte": 1.755274986058527e-07
+      },
+      {
+        "projection": "model.layers.19.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.04972471707310435,
+        "gain_per_byte": 1.6860865978022037e-07
+      },
+      {
+        "projection": "model.layers.14.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.049445624027412524,
+        "gain_per_byte": 1.676622993551043e-07
+      },
+      {
+        "projection": "model.layers.18.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.047240947575111374,
+        "gain_per_byte": 1.6018658981361008e-07
+      },
+      {
+        "projection": "model.layers.20.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.04596584523652451,
+        "gain_per_byte": 1.5586291923192175e-07
+      },
+      {
+        "projection": "model.layers.12.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.044959428568779485,
+        "gain_per_byte": 1.5245031931145387e-07
+      },
+      {
+        "projection": "model.layers.5.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.04371831282759019,
+        "gain_per_byte": 1.4824189191213038e-07
+      },
+      {
+        "projection": "model.layers.11.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.04050391132698833,
+        "gain_per_byte": 1.3734236425438208e-07
+      },
+      {
+        "projection": "model.layers.8.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03848181676406082,
+        "gain_per_byte": 1.304857610543512e-07
+      },
+      {
+        "projection": "model.layers.9.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03811762798900092,
+        "gain_per_byte": 1.2925085445489134e-07
+      },
+      {
+        "projection": "model.layers.17.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03809516204545299,
+        "gain_per_byte": 1.2917467598962737e-07
+      },
+      {
+        "projection": "model.layers.7.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0373391705410619,
+        "gain_per_byte": 1.26611228234395e-07
+      },
+      {
+        "projection": "model.layers.2.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.21520419585889533,
+        "gain_per_byte": 1.250954449514598e-07
+      },
+      {
+        "projection": "model.layers.22.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03623440256769598,
+        "gain_per_byte": 1.2286513457470695e-07
+      },
+      {
+        "projection": "model.layers.16.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.20623702179994857,
+        "gain_per_byte": 1.198829414294716e-07
+      },
+      {
+        "projection": "model.layers.1.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.20446215632830192,
+        "gain_per_byte": 1.1885123484485555e-07
+      },
+      {
+        "projection": "model.layers.3.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.20338360236139474,
+        "gain_per_byte": 1.1822428522681522e-07
+      },
+      {
+        "projection": "model.layers.4.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.2032295682927752,
+        "gain_per_byte": 1.18134747193996e-07
+      },
+      {
+        "projection": "model.layers.18.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.20155903108641324,
+        "gain_per_byte": 1.1716368529483656e-07
+      },
+      {
+        "projection": "model.layers.6.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1996936329967361,
+        "gain_per_byte": 1.1607935325796137e-07
+      },
+      {
+        "projection": "model.layers.17.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19942486523219533,
+        "gain_per_byte": 1.1592312199602128e-07
+      },
+      {
+        "projection": "model.layers.12.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19905634499310715,
+        "gain_per_byte": 1.1570890589722095e-07
+      },
+      {
+        "projection": "model.layers.20.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19817877175236476,
+        "gain_per_byte": 1.1519878380322543e-07
+      },
+      {
+        "projection": "model.layers.13.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1971339532472118,
+        "gain_per_byte": 1.1459144417736921e-07
+      },
+      {
+        "projection": "model.layers.8.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19665715732027603,
+        "gain_per_byte": 1.1431428880689408e-07
+      },
+      {
+        "projection": "model.layers.15.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1948673433351445,
+        "gain_per_byte": 1.1327389284269467e-07
+      },
+      {
+        "projection": "model.layers.4.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1945241876656441,
+        "gain_per_byte": 1.1307442084358962e-07
+      },
+      {
+        "projection": "model.layers.7.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19442067003255298,
+        "gain_per_byte": 1.1301424736825299e-07
+      },
+      {
+        "projection": "model.layers.24.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.033324905802546954,
+        "gain_per_byte": 1.1299949070416583e-07
+      },
+      {
+        "projection": "model.layers.25.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03330008391547624,
+        "gain_per_byte": 1.1291532360662244e-07
+      },
+      {
+        "projection": "model.layers.11.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19142258473000767,
+        "gain_per_byte": 1.1127149875023697e-07
+      },
+      {
+        "projection": "model.layers.10.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19107039365674958,
+        "gain_per_byte": 1.1106677458655924e-07
+      },
+      {
+        "projection": "model.layers.6.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.19095959280662267,
+        "gain_per_byte": 1.1100236747036753e-07
+      },
+      {
+        "projection": "model.layers.5.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1905286825290579,
+        "gain_per_byte": 1.1075188484064472e-07
+      },
+      {
+        "projection": "model.layers.9.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18975096038742198,
+        "gain_per_byte": 1.1029980491270344e-07
+      },
+      {
+        "projection": "model.layers.26.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.032499406018470615,
+        "gain_per_byte": 1.1020035135386357e-07
+      },
+      {
+        "projection": "model.layers.3.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18947540708250066,
+        "gain_per_byte": 1.101396293029789e-07
+      },
+      {
+        "projection": "model.layers.14.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18923868861642587,
+        "gain_per_byte": 1.1000202788808237e-07
+      },
+      {
+        "projection": "model.layers.14.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18896659837294458,
+        "gain_per_byte": 1.0984386531165398e-07
+      },
+      {
+        "projection": "model.layers.9.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18830417743343325,
+        "gain_per_byte": 1.0945880849692688e-07
+      },
+      {
+        "projection": "model.layers.7.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18772780456939478,
+        "gain_per_byte": 1.0912377032726167e-07
+      },
+      {
+        "projection": "model.layers.5.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18734590555710248,
+        "gain_per_byte": 1.0890177731881422e-07
+      },
+      {
+        "projection": "model.layers.13.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03211115906666361,
+        "gain_per_byte": 1.088838672779121e-07
+      },
+      {
+        "projection": "model.layers.21.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1866225353081107,
+        "gain_per_byte": 1.0848129145049218e-07
+      },
+      {
+        "projection": "model.layers.4.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03192462411649666,
+        "gain_per_byte": 1.0825135673182732e-07
+      },
+      {
+        "projection": "model.layers.27.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0318274355206121,
+        "gain_per_byte": 1.079218055576311e-07
+      },
+      {
+        "projection": "model.layers.8.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1849760187761577,
+        "gain_per_byte": 1.0752419246195923e-07
+      },
+      {
+        "projection": "model.layers.10.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.18390947872059582,
+        "gain_per_byte": 1.0690422637683444e-07
+      },
+      {
+        "projection": "model.layers.19.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.183017825027046,
+        "gain_per_byte": 1.0638591949581822e-07
+      },
+      {
+        "projection": "model.layers.2.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.03091453016819616,
+        "gain_per_byte": 1.0482628773395508e-07
+      },
+      {
+        "projection": "model.layers.16.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.17945007758315176,
+        "gain_per_byte": 1.0431203356535515e-07
+      },
+      {
+        "projection": "model.layers.12.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.17729322343180545,
+        "gain_per_byte": 1.030582818497753e-07
+      },
+      {
+        "projection": "model.layers.13.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.17696661947104136,
+        "gain_per_byte": 1.0286843114713621e-07
+      },
+      {
+        "projection": "model.layers.22.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.17624018580725231,
+        "gain_per_byte": 1.0244616455499693e-07
+      },
+      {
+        "projection": "model.layers.11.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.17352491028189349,
+        "gain_per_byte": 1.0086780964116762e-07
+      },
+      {
+        "projection": "model.layers.6.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.029722318537514506,
+        "gain_per_byte": 1.0078368644719275e-07
+      },
+      {
+        "projection": "model.layers.22.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.029690766329777473,
+        "gain_per_byte": 1.0067669789556706e-07
+      },
+      {
+        "projection": "model.layers.15.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.17262711107469605,
+        "gain_per_byte": 1.0034593045171599e-07
+      },
+      {
+        "projection": "model.layers.17.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.17101215958435118,
+        "gain_per_byte": 9.940717981791247e-08
+      },
+      {
+        "projection": "model.layers.23.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.029252663992271034,
+        "gain_per_byte": 9.91911620831673e-08
+      },
+      {
+        "projection": "model.layers.20.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.02921787249769288,
+        "gain_per_byte": 9.90731896216257e-08
+      },
+      {
+        "projection": "model.layers.3.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.029187642182689936,
+        "gain_per_byte": 9.897068339942063e-08
+      },
+      {
+        "projection": "model.layers.23.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.16901793684043265,
+        "gain_per_byte": 9.82479636581756e-08
+      },
+      {
+        "projection": "model.layers.21.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.02887205745722598,
+        "gain_per_byte": 9.790058545337586e-08
+      },
+      {
+        "projection": "model.layers.25.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.16816203554665182,
+        "gain_per_byte": 9.77504391895995e-08
+      },
+      {
+        "projection": "model.layers.20.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.16535331678867038,
+        "gain_per_byte": 9.611776692049757e-08
+      },
+      {
+        "projection": "model.layers.18.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1630286295935396,
+        "gain_per_byte": 9.476645600442916e-08
+      },
+      {
+        "projection": "model.layers.2.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.16295870570562765,
+        "gain_per_byte": 9.472581014324523e-08
+      },
+      {
+        "projection": "model.layers.23.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.1611471511021026,
+        "gain_per_byte": 9.367277663580182e-08
+      },
+      {
+        "projection": "model.layers.24.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.15973244574637724,
+        "gain_per_byte": 9.285042651737888e-08
+      },
+      {
+        "projection": "model.layers.25.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.15854843732775725,
+        "gain_per_byte": 9.216217757612377e-08
+      },
+      {
+        "projection": "model.layers.19.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.15845341334839594,
+        "gain_per_byte": 9.210694135300173e-08
+      },
+      {
+        "projection": "model.layers.24.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.15568268294055115,
+        "gain_per_byte": 9.04963512256738e-08
+      },
+      {
+        "projection": "model.layers.15.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.02650824985247926,
+        "gain_per_byte": 8.988528731445061e-08
+      },
+      {
+        "projection": "model.layers.21.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.15366164361081341,
+        "gain_per_byte": 8.932154692778868e-08
+      },
+      {
+        "projection": "model.layers.22.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.15080319395734199,
+        "gain_per_byte": 8.765996672557546e-08
+      },
+      {
+        "projection": "model.layers.14.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.025050184290937322,
+        "gain_per_byte": 8.494121734936972e-08
+      },
+      {
+        "projection": "model.layers.26.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.14517506852298748,
+        "gain_per_byte": 8.438840943719045e-08
+      },
+      {
+        "projection": "model.layers.26.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.14385024558074008,
+        "gain_per_byte": 8.361830681544136e-08
+      },
+      {
+        "projection": "model.layers.23.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.01633085235127321,
+        "gain_per_byte": 8.306301041297002e-08
+      },
+      {
+        "projection": "model.layers.19.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.02437700328704838,
+        "gain_per_byte": 8.26585669184312e-08
+      },
+      {
+        "projection": "model.layers.0.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.14180277640512118,
+        "gain_per_byte": 8.242813918638461e-08
+      },
+      {
+        "projection": "model.layers.17.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.024263129788440495,
+        "gain_per_byte": 8.227243987508305e-08
+      },
+      {
+        "projection": "model.layers.16.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.024179481901691193,
+        "gain_per_byte": 8.198880310632051e-08
+      },
+      {
+        "projection": "model.layers.24.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.015995092195586785,
+        "gain_per_byte": 8.135524594923292e-08
+      },
+      {
+        "projection": "model.layers.22.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.015662337527898994,
+        "gain_per_byte": 7.966276818796281e-08
+      },
+      {
+        "projection": "model.layers.0.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.13416713664894092,
+        "gain_per_byte": 7.798963951412581e-08
+      },
+      {
+        "projection": "model.layers.12.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.022983678756532275,
+        "gain_per_byte": 7.793402356137517e-08
+      },
+      {
+        "projection": "model.layers.18.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.022515484693672524,
+        "gain_per_byte": 7.634645146237699e-08
+      },
+      {
+        "projection": "model.layers.0.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.021609374247059755,
+        "gain_per_byte": 7.32739740907788e-08
+      },
+      {
+        "projection": "model.layers.24.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.02120086238033474,
+        "gain_per_byte": 7.188877488991544e-08
+      },
+      {
+        "projection": "model.layers.8.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0208092715995438,
+        "gain_per_byte": 7.056095241815796e-08
+      },
+      {
+        "projection": "model.layers.10.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.02066528499972614,
+        "gain_per_byte": 7.007271660605923e-08
+      },
+      {
+        "projection": "model.layers.21.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.01353552501026037,
+        "gain_per_byte": 6.884524032725204e-08
+      },
+      {
+        "projection": "model.layers.9.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.020301290706029346,
+        "gain_per_byte": 6.883846946217633e-08
+      },
+      {
+        "projection": "model.layers.13.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.019980201136404124,
+        "gain_per_byte": 6.774970545926962e-08
+      },
+      {
+        "projection": "model.layers.20.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.013266637196997375,
+        "gain_per_byte": 6.747760618589973e-08
+      },
+      {
+        "projection": "model.layers.21.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.019475017815394798,
+        "gain_per_byte": 6.603670862967529e-08
+      },
+      {
+        "projection": "model.layers.11.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.019250715863765512,
+        "gain_per_byte": 6.527613614829343e-08
+      },
+      {
+        "projection": "model.layers.4.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.017532839057753748,
+        "gain_per_byte": 5.945108729978349e-08
+      },
+      {
+        "projection": "model.layers.2.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.017273688492902915,
+        "gain_per_byte": 5.8572348676564246e-08
+      },
+      {
+        "projection": "model.layers.1.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.016748748282618384,
+        "gain_per_byte": 5.679235935675179e-08
+      },
+      {
+        "projection": "model.layers.5.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.016607260763957354,
+        "gain_per_byte": 5.6312597534035086e-08
+      },
+      {
+        "projection": "model.layers.0.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.010854665842849059,
+        "gain_per_byte": 5.5209685479985856e-08
+      },
+      {
+        "projection": "model.layers.27.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.09488534873866984,
+        "gain_per_byte": 5.5155638915242424e-08
+      },
+      {
+        "projection": "model.layers.19.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.010760494189899078,
+        "gain_per_byte": 5.4730703683975614e-08
+      },
+      {
+        "projection": "model.layers.26.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.09328396290552858,
+        "gain_per_byte": 5.422477382436325e-08
+      },
+      {
+        "projection": "model.layers.25.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.010575650172778804,
+        "gain_per_byte": 5.3790538395074484e-08
+      },
+      {
+        "projection": "model.layers.23.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.015092113874922607,
+        "gain_per_byte": 5.117497380548302e-08
+      },
+      {
+        "projection": "model.layers.7.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.014888775029104018,
+        "gain_per_byte": 5.048548390402567e-08
+      },
+      {
+        "projection": "model.layers.25.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.014848120865368802,
+        "gain_per_byte": 5.034763205759278e-08
+      },
+      {
+        "projection": "model.layers.27.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0144576234621802,
+        "gain_per_byte": 4.9023517056546356e-08
+      },
+      {
+        "projection": "model.layers.25.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.08368912299128464,
+        "gain_per_byte": 4.864741617331929e-08
+      },
+      {
+        "projection": "model.layers.3.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.014172522626934438,
+        "gain_per_byte": 4.805678516620022e-08
+      },
+      {
+        "projection": "model.layers.26.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.009408175488324347,
+        "gain_per_byte": 4.7852455079774714e-08
+      },
+      {
+        "projection": "model.layers.27.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.009344312324637801,
+        "gain_per_byte": 4.7527630231922414e-08
+      },
+      {
+        "projection": "model.layers.6.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.013856316846534412,
+        "gain_per_byte": 4.698458132098529e-08
+      },
+      {
+        "projection": "model.layers.0.self_attn.q_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 294912,
+        "predicted_gain": 0.013486313591520225,
+        "gain_per_byte": 4.5729958738607535e-08
+      },
+      {
+        "projection": "model.layers.6.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.008639450658342396,
+        "gain_per_byte": 4.3942518403841126e-08
+      },
+      {
+        "projection": "model.layers.5.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.008570532493626349,
+        "gain_per_byte": 4.3591982491182195e-08
+      },
+      {
+        "projection": "model.layers.4.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.008462902314307812,
+        "gain_per_byte": 4.304454709018866e-08
+      },
+      {
+        "projection": "model.layers.20.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.07233393640101798,
+        "gain_per_byte": 4.204679152774948e-08
+      },
+      {
+        "projection": "model.layers.18.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.07231137102716624,
+        "gain_per_byte": 4.203367456471252e-08
+      },
+      {
+        "projection": "model.layers.9.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.07222062254860234,
+        "gain_per_byte": 4.198092363548778e-08
+      },
+      {
+        "projection": "model.layers.1.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.01235673846047529,
+        "gain_per_byte": 4.1899747926416326e-08
+      },
+      {
+        "projection": "model.layers.0.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.008187022081411737,
+        "gain_per_byte": 4.1641347663430466e-08
+      },
+      {
+        "projection": "model.layers.14.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.07149304590192031,
+        "gain_per_byte": 4.155799264202027e-08
+      },
+      {
+        "projection": "model.layers.16.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.07140912612903014,
+        "gain_per_byte": 4.15092111520125e-08
+      },
+      {
+        "projection": "model.layers.3.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.00808590735326096,
+        "gain_per_byte": 4.112705156077556e-08
+      },
+      {
+        "projection": "model.layers.7.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.07072108262165766,
+        "gain_per_byte": 4.110926026649557e-08
+      },
+      {
+        "projection": "model.layers.13.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.07039592966283925,
+        "gain_per_byte": 4.092025301271813e-08
+      },
+      {
+        "projection": "model.layers.15.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.00792730558932533,
+        "gain_per_byte": 4.032036127383082e-08
+      },
+      {
+        "projection": "model.layers.16.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.007823368129826352,
+        "gain_per_byte": 3.97917080171018e-08
+      },
+      {
+        "projection": "model.layers.17.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.06754590635088578,
+        "gain_per_byte": 3.92635709349922e-08
+      },
+      {
+        "projection": "model.layers.24.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.0669913382349229,
+        "gain_per_byte": 3.894120758633446e-08
+      },
+      {
+        "projection": "model.layers.17.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.007617430129131499,
+        "gain_per_byte": 3.8744253179583224e-08
+      },
+      {
+        "projection": "model.layers.15.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.06584310046178468,
+        "gain_per_byte": 3.827375166351881e-08
+      },
+      {
+        "projection": "model.layers.10.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.0657469881891928,
+        "gain_per_byte": 3.82178828294694e-08
+      },
+      {
+        "projection": "model.layers.8.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.06471595004885838,
+        "gain_per_byte": 3.761855355332635e-08
+      },
+      {
+        "projection": "model.layers.21.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.06452896729595431,
+        "gain_per_byte": 3.750986287199725e-08
+      },
+      {
+        "projection": "model.layers.19.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.06427568381038225,
+        "gain_per_byte": 3.736263242325977e-08
+      },
+      {
+        "projection": "model.layers.10.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.007317706516944024,
+        "gain_per_byte": 3.721978005444348e-08
+      },
+      {
+        "projection": "model.layers.14.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.00723531573772852,
+        "gain_per_byte": 3.6800718880862016e-08
+      },
+      {
+        "projection": "model.layers.12.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.06292087574031541,
+        "gain_per_byte": 3.6575099830447476e-08
+      },
+      {
+        "projection": "model.layers.2.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.007132756378451804,
+        "gain_per_byte": 3.62790750043325e-08
+      },
+      {
+        "projection": "model.layers.7.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006941012464029559,
+        "gain_per_byte": 3.53038150229368e-08
+      },
+      {
+        "projection": "model.layers.6.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.060541461717137035,
+        "gain_per_byte": 3.5191976909608116e-08
+      },
+      {
+        "projection": "model.layers.22.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.0602470833988617,
+        "gain_per_byte": 3.5020858560536236e-08
+      },
+      {
+        "projection": "model.layers.0.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.06019847314120224,
+        "gain_per_byte": 3.499260203985435e-08
+      },
+      {
+        "projection": "model.layers.8.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.0067791436512778976,
+        "gain_per_byte": 3.4480507666411835e-08
+      },
+      {
+        "projection": "model.layers.11.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006738929911704205,
+        "gain_per_byte": 3.427597000988874e-08
+      },
+      {
+        "projection": "model.layers.23.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.05856634073380793,
+        "gain_per_byte": 3.4043864358844826e-08
+      },
+      {
+        "projection": "model.layers.18.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006565831976459465,
+        "gain_per_byte": 3.3395548382870815e-08
+      },
+      {
+        "projection": "model.layers.26.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006493214913420665,
+        "gain_per_byte": 3.302619890045504e-08
+      },
+      {
+        "projection": "model.layers.1.mlp.up_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.05642622734056858,
+        "gain_per_byte": 3.279984383171072e-08
+      },
+      {
+        "projection": "model.layers.25.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006351036010065098,
+        "gain_per_byte": 3.2303039601974984e-08
+      },
+      {
+        "projection": "model.layers.26.self_attn.o_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.00938002590654774,
+        "gain_per_byte": 3.180618593528829e-08
+      },
+      {
+        "projection": "model.layers.9.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006144181742874364,
+        "gain_per_byte": 3.125092439206118e-08
+      },
+      {
+        "projection": "model.layers.27.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006121953884362661,
+        "gain_per_byte": 3.113786765728078e-08
+      },
+      {
+        "projection": "model.layers.1.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.006118807737601889,
+        "gain_per_byte": 3.1121865527353355e-08
+      },
+      {
+        "projection": "model.layers.27.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.052690390694327384,
+        "gain_per_byte": 3.0628249799064933e-08
+      },
+      {
+        "projection": "model.layers.13.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.00590726837644106,
+        "gain_per_byte": 3.0045920697230324e-08
+      },
+      {
+        "projection": "model.layers.24.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.005878850999809386,
+        "gain_per_byte": 2.990138244531955e-08
+      },
+      {
+        "projection": "model.layers.12.self_attn.v_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.005830838027641395,
+        "gain_per_byte": 2.9657175840461197e-08
+      },
+      {
+        "projection": "model.layers.11.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.05075432060673629,
+        "gain_per_byte": 2.950283703423566e-08
+      },
+      {
+        "projection": "model.layers.23.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.005497750938338438,
+        "gain_per_byte": 2.796300729542256e-08
+      },
+      {
+        "projection": "model.layers.22.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.005285386371801155,
+        "gain_per_byte": 2.6882865253708675e-08
+      },
+      {
+        "projection": "model.layers.21.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.004999988186662576,
+        "gain_per_byte": 2.5431255018425375e-08
+      },
+      {
+        "projection": "model.layers.5.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.004913350029272717,
+        "gain_per_byte": 2.49905905623002e-08
+      },
+      {
+        "projection": "model.layers.12.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.0048698673826862255,
+        "gain_per_byte": 2.476942638491936e-08
+      },
+      {
+        "projection": "model.layers.20.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.004787280278026874,
+        "gain_per_byte": 2.4349366648492808e-08
+      },
+      {
+        "projection": "model.layers.6.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.004774308459619409,
+        "gain_per_byte": 2.4283388568213955e-08
+      },
+      {
+        "projection": "model.layers.2.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03998572249710976,
+        "gain_per_byte": 2.324318876552604e-08
+      },
+      {
+        "projection": "model.layers.16.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03832070518794437,
+        "gain_per_byte": 2.227533551196543e-08
+      },
+      {
+        "projection": "model.layers.4.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.004357536229527108,
+        "gain_per_byte": 2.216357538618524e-08
+      },
+      {
+        "projection": "model.layers.15.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0064674475022187565,
+        "gain_per_byte": 2.193009271314411e-08
+      },
+      {
+        "projection": "model.layers.1.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03764239951249444,
+        "gain_per_byte": 2.188104510352402e-08
+      },
+      {
+        "projection": "model.layers.18.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.037295784010958365,
+        "gain_per_byte": 2.167956194833424e-08
+      },
+      {
+        "projection": "model.layers.4.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03692827529655757,
+        "gain_per_byte": 2.1465933835889584e-08
+      },
+      {
+        "projection": "model.layers.19.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.036860403954605644,
+        "gain_per_byte": 2.1426481093404507e-08
+      },
+      {
+        "projection": "model.layers.3.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03669362272091339,
+        "gain_per_byte": 2.132953329666189e-08
+      },
+      {
+        "projection": "model.layers.17.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.0041700658656733175,
+        "gain_per_byte": 2.1210051807013538e-08
+      },
+      {
+        "projection": "model.layers.12.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03643808166877853,
+        "gain_per_byte": 2.1180990553372937e-08
+      },
+      {
+        "projection": "model.layers.17.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03625833174802923,
+        "gain_per_byte": 2.1076504224812376e-08
+      },
+      {
+        "projection": "model.layers.20.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.036237658773897036,
+        "gain_per_byte": 2.106448728951418e-08
+      },
+      {
+        "projection": "model.layers.16.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.00412542402010387,
+        "gain_per_byte": 2.0982991638711904e-08
+      },
+      {
+        "projection": "model.layers.6.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03609379373494086,
+        "gain_per_byte": 2.0980860383498918e-08
+      },
+      {
+        "projection": "model.layers.15.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.036074914083430464,
+        "gain_per_byte": 2.0969885883690513e-08
+      },
+      {
+        "projection": "model.layers.13.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03594629946312286,
+        "gain_per_byte": 2.0895123850866617e-08
+      },
+      {
+        "projection": "model.layers.7.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03587721501304163,
+        "gain_per_byte": 2.0854965944150872e-08
+      },
+      {
+        "projection": "model.layers.8.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03544846932118754,
+        "gain_per_byte": 2.060574156040012e-08
+      },
+      {
+        "projection": "model.layers.14.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03544187459652859,
+        "gain_per_byte": 2.060190813135265e-08
+      },
+      {
+        "projection": "model.layers.19.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.004039194820129931,
+        "gain_per_byte": 2.0544407247568417e-08
+      },
+      {
+        "projection": "model.layers.2.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.004034534909595296,
+        "gain_per_byte": 2.052070571693571e-08
+      },
+      {
+        "projection": "model.layers.10.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03510517470430896,
+        "gain_per_byte": 2.0406188792962332e-08
+      },
+      {
+        "projection": "model.layers.7.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03496293506895644,
+        "gain_per_byte": 2.032350671326058e-08
+      },
+      {
+        "projection": "model.layers.6.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03490419997273968,
+        "gain_per_byte": 2.0289364753499163e-08
+      },
+      {
+        "projection": "model.layers.4.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03485390851000075,
+        "gain_per_byte": 2.0260130969820007e-08
+      },
+      {
+        "projection": "model.layers.14.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03484688747509572,
+        "gain_per_byte": 2.025604973208224e-08
+      },
+      {
+        "projection": "model.layers.11.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03483970779922333,
+        "gain_per_byte": 2.0251876278380378e-08
+      },
+      {
+        "projection": "model.layers.9.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03461492956318042,
+        "gain_per_byte": 2.012121556639487e-08
+      },
+      {
+        "projection": "model.layers.14.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003941903622154171,
+        "gain_per_byte": 2.0049558625051733e-08
+      },
+      {
+        "projection": "model.layers.9.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003936183071786821,
+        "gain_per_byte": 2.0020462401259464e-08
+      },
+      {
+        "projection": "model.layers.21.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.034385282381643456,
+        "gain_per_byte": 1.9987724598704577e-08
+      },
+      {
+        "projection": "model.layers.5.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.034337122885857385,
+        "gain_per_byte": 1.9959730100131012e-08
+      },
+      {
+        "projection": "model.layers.9.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.034313160296481654,
+        "gain_per_byte": 1.994580095359099e-08
+      },
+      {
+        "projection": "model.layers.8.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003909989466693553,
+        "gain_per_byte": 1.9887234836291262e-08
+      },
+      {
+        "projection": "model.layers.5.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03404853890143825,
+        "gain_per_byte": 1.9791979923176064e-08
+      },
+      {
+        "projection": "model.layers.18.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003887968893128209,
+        "gain_per_byte": 1.9775232407268315e-08
+      },
+      {
+        "projection": "model.layers.3.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.033785483275069625,
+        "gain_per_byte": 1.963906905405368e-08
+      },
+      {
+        "projection": "model.layers.8.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03357954864215022,
+        "gain_per_byte": 1.951936188741061e-08
+      },
+      {
+        "projection": "model.layers.10.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.033240714133860386,
+        "gain_per_byte": 1.9322401724016686e-08
+      },
+      {
+        "projection": "model.layers.16.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03309299549946552,
+        "gain_per_byte": 1.923653477228976e-08
+      },
+      {
+        "projection": "model.layers.13.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.032427863275777305,
+        "gain_per_byte": 1.8849901922768616e-08
+      },
+      {
+        "projection": "model.layers.12.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03233750428922961,
+        "gain_per_byte": 1.8797377400268328e-08
+      },
+      {
+        "projection": "model.layers.11.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.031741045978060246,
+        "gain_per_byte": 1.845066381723182e-08
+      },
+      {
+        "projection": "model.layers.15.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03170780338387438,
+        "gain_per_byte": 1.8431340322657634e-08
+      },
+      {
+        "projection": "model.layers.17.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03160062034650017,
+        "gain_per_byte": 1.8369036194719688e-08
+      },
+      {
+        "projection": "model.layers.22.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.031155047910852204,
+        "gain_per_byte": 1.8110030640143814e-08
+      },
+      {
+        "projection": "model.layers.10.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003556585763389462,
+        "gain_per_byte": 1.8089730648750113e-08
+      },
+      {
+        "projection": "model.layers.18.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03032650157818126,
+        "gain_per_byte": 1.7628407260382522e-08
+      },
+      {
+        "projection": "model.layers.20.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.03028660096289704,
+        "gain_per_byte": 1.7605213543350678e-08
+      },
+      {
+        "projection": "model.layers.27.mlp.down_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.029975278028891855,
+        "gain_per_byte": 1.7424245506005776e-08
+      },
+      {
+        "projection": "model.layers.15.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.0034248938040716084,
+        "gain_per_byte": 1.7419910705930626e-08
+      },
+      {
+        "projection": "model.layers.19.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.029877377944256427,
+        "gain_per_byte": 1.7367337439695188e-08
+      },
+      {
+        "projection": "model.layers.25.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.029626621433862733,
+        "gain_per_byte": 1.7221575889289628e-08
+      },
+      {
+        "projection": "model.layers.23.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.029614650973951856,
+        "gain_per_byte": 1.721461761413682e-08
+      },
+      {
+        "projection": "model.layers.2.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.029607373673867676,
+        "gain_per_byte": 1.7210387412730003e-08
+      },
+      {
+        "projection": "model.layers.23.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.02955923390148981,
+        "gain_per_byte": 1.7182404379121215e-08
+      },
+      {
+        "projection": "model.layers.24.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.02890562828556053,
+        "gain_per_byte": 1.6802471799177205e-08
+      },
+      {
+        "projection": "model.layers.25.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.028787893650118874,
+        "gain_per_byte": 1.6734034162317983e-08
+      },
+      {
+        "projection": "model.layers.7.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003271730207472556,
+        "gain_per_byte": 1.6640880368411033e-08
+      },
+      {
+        "projection": "model.layers.21.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.02845615388246013,
+        "gain_per_byte": 1.6541198080857126e-08
+      },
+      {
+        "projection": "model.layers.3.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003207833383865554,
+        "gain_per_byte": 1.6315884317350027e-08
+      },
+      {
+        "projection": "model.layers.22.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.0280295505695203,
+        "gain_per_byte": 1.6293219034551886e-08
+      },
+      {
+        "projection": "model.layers.11.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.00319541367034415,
+        "gain_per_byte": 1.6252714387736764e-08
+      },
+      {
+        "projection": "model.layers.4.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.027741574210725324,
+        "gain_per_byte": 1.61258220625961e-08
+      },
+      {
+        "projection": "model.layers.24.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.027637871776248234,
+        "gain_per_byte": 1.6065541164578818e-08
+      },
+      {
+        "projection": "model.layers.13.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.003155403009356039,
+        "gain_per_byte": 1.604920964231384e-08
+      },
+      {
+        "projection": "model.layers.1.self_attn.k_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 196608,
+        "predicted_gain": 0.0030453597117291627,
+        "gain_per_byte": 1.54895004869037e-08
+      },
+      {
+        "projection": "model.layers.26.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.02649509244952201,
+        "gain_per_byte": 1.5401258166807346e-08
+      },
+      {
+        "projection": "model.layers.26.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.02601012699744748,
+        "gain_per_byte": 1.5119353955919527e-08
+      },
+      {
+        "projection": "model.layers.0.mlp.down_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.025286498432119494,
+        "gain_per_byte": 1.4698717931617079e-08
+      },
+      {
+        "projection": "model.layers.0.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.02457076861470236,
+        "gain_per_byte": 1.4282673348390044e-08
+      },
+      {
+        "projection": "model.layers.15.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.016119933582219165,
+        "gain_per_byte": 1.3665037012921791e-08
+      },
+      {
+        "projection": "model.layers.16.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.01580755364467223,
+        "gain_per_byte": 1.3400229258789258e-08
+      },
+      {
+        "projection": "model.layers.5.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.02129193864031934,
+        "gain_per_byte": 1.2376731445498128e-08
+      },
+      {
+        "projection": "model.layers.10.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.014466319716870188,
+        "gain_per_byte": 1.2263251170578163e-08
+      },
+      {
+        "projection": "model.layers.3.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.020251036812953517,
+        "gain_per_byte": 1.1771668534315429e-08
+      },
+      {
+        "projection": "model.layers.19.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.0136984176872132,
+        "gain_per_byte": 1.1612292554400296e-08
+      },
+      {
+        "projection": "model.layers.14.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.013609993811652017,
+        "gain_per_byte": 1.153733470632936e-08
+      },
+      {
+        "projection": "model.layers.18.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.012823447714493645,
+        "gain_per_byte": 1.0870571318303126e-08
+      },
+      {
+        "projection": "model.layers.20.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.012591441582490136,
+        "gain_per_byte": 1.0673897283333789e-08
+      },
+      {
+        "projection": "model.layers.12.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.012333369991882387,
+        "gain_per_byte": 1.0455127285327815e-08
+      },
+      {
+        "projection": "model.layers.5.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.012139728325395293,
+        "gain_per_byte": 1.029097521073684e-08
+      },
+      {
+        "projection": "model.layers.2.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.017226676598041005,
+        "gain_per_byte": 1.0013646645996678e-08
+      },
+      {
+        "projection": "model.layers.27.mlp.up_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.016870063065387197,
+        "gain_per_byte": 9.806351763269157e-09
+      },
+      {
+        "projection": "model.layers.26.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.016668118904735144,
+        "gain_per_byte": 9.688964207086556e-09
+      },
+      {
+        "projection": "model.layers.11.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.011313391232265078,
+        "gain_per_byte": 9.590480577481653e-09
+      },
+      {
+        "projection": "model.layers.8.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.010672926349878886,
+        "gain_per_byte": 9.047551769577776e-09
+      },
+      {
+        "projection": "model.layers.17.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.010558123127965982,
+        "gain_per_byte": 8.950231872529757e-09
+      },
+      {
+        "projection": "model.layers.9.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.010403370650878497,
+        "gain_per_byte": 8.81904657226435e-09
+      },
+      {
+        "projection": "model.layers.25.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.015094559624706346,
+        "gain_per_byte": 8.77427433541803e-09
+      },
+      {
+        "projection": "model.layers.7.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.010236219542919957,
+        "gain_per_byte": 8.677350822380877e-09
+      },
+      {
+        "projection": "model.layers.1.mlp.gate_proj",
+        "from_bits": 2,
+        "to_bits": 3,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.014665257920037644,
+        "gain_per_byte": 8.524726748533788e-09
+      },
+      {
+        "projection": "model.layers.22.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.009903897610271687,
+        "gain_per_byte": 8.39563802954075e-09
+      },
+      {
+        "projection": "model.layers.25.self_attn.q_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.009842014584792043,
+        "gain_per_byte": 8.343179138855016e-09
+      },
+      {
+        "projection": "model.layers.24.self_attn.q_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.009540433525695021,
+        "gain_per_byte": 8.087525707410195e-09
+      },
+      {
+        "projection": "model.layers.26.self_attn.q_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.009535330562096347,
+        "gain_per_byte": 8.083199871568761e-09
+      },
+      {
+        "projection": "model.layers.27.self_attn.q_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.009457555571371014,
+        "gain_per_byte": 8.017269195023443e-09
+      },
+      {
+        "projection": "model.layers.18.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.013412648950393768,
+        "gain_per_byte": 7.79660118489221e-09
+      },
+      {
+        "projection": "model.layers.20.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.013309813482768202,
+        "gain_per_byte": 7.736824243610608e-09
+      },
+      {
+        "projection": "model.layers.14.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.013139068254630902,
+        "gain_per_byte": 7.63757222762678e-09
+      },
+      {
+        "projection": "model.layers.16.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.013101310663478393,
+        "gain_per_byte": 7.615624223097094e-09
+      },
+      {
+        "projection": "model.layers.13.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.00893023846187935,
+        "gain_per_byte": 7.570256942646747e-09
+      },
+      {
+        "projection": "model.layers.9.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.013009143656324952,
+        "gain_per_byte": 7.562048721357045e-09
+      },
+      {
+        "projection": "model.layers.4.self_attn.o_proj",
+        "from_bits": 4,
+        "to_bits": 8,
+        "added_bytes": 1179648,
+        "predicted_gain": 0.008918479016560406,
+        "gain_per_byte": 7.56028833733487e-09
+      },
+      {
+        "projection": "model.layers.7.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.012854623434988867,
+        "gain_per_byte": 7.472228094185306e-09
+      },
+      {
+        "projection": "model.layers.13.mlp.gate_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 1720320,
+        "predicted_gain": 0.012795398064732575,
+        "gain_per_byte": 7.4378011443990505e-09
+      },
+      {
+        "projection": "model.layers.0.self_attn.q_proj",
+        "from_bits": 3,
+        "to_bits": 4,
+        "added_bytes": 294912,
+        "predicted_gain": 0.0021843110492934083,
+        "gain_per_byte": 7.406653677345813e-09
+      }
+    ]
+  },
+  "projections": {
+    "model.layers.0.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.0.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.0.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.0.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.0.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.0.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.0.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.1.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.1.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.1.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.1.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.1.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.1.mlp.up_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.1.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.2.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.2.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.2.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.2.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.2.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.2.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.2.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.3.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.3.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.3.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.3.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.3.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.3.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.3.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.4.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.4.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.4.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.4.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.4.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.4.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.4.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.5.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.5.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.5.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.5.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.5.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.5.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.5.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.6.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.6.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.6.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.6.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.6.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.6.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.6.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.7.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.7.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.7.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.7.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.7.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.7.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.7.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.8.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.8.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.8.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.8.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.8.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.8.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.8.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.9.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.9.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.9.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.9.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.9.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.9.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.9.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.10.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.10.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.10.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.10.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.10.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.10.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.10.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.11.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.11.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.11.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.11.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.11.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.11.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.11.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.12.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.12.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.12.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.12.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.12.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.12.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.12.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.13.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.13.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.13.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.13.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.13.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.13.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.13.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.14.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.14.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.14.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.14.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.14.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.14.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.14.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.15.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.15.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.15.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.15.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.15.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.15.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.15.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.16.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.16.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.16.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.16.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.16.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.16.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.16.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.17.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.17.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.17.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.17.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.17.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.17.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.17.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.18.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.18.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.18.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.18.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.18.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.18.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.18.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.19.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.19.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.19.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.19.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.19.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.19.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.19.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.20.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.20.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.20.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.20.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.20.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.20.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.20.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.21.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.21.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.21.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.21.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.21.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.21.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.21.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.22.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.22.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.22.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.22.self_attn.o_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.22.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.22.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.22.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.23.self_attn.q_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.23.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.23.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.23.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.23.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.23.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.23.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.24.self_attn.q_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.24.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.24.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.24.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.24.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.24.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.24.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.25.self_attn.q_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.25.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.25.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.25.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.25.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.25.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.25.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.26.self_attn.q_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.26.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.26.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.26.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.26.mlp.gate_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.26.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.26.mlp.down_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7203840
+    },
+    "model.layers.27.self_attn.q_proj": {
+      "bits": 8,
+      "weights": 2359296,
+      "packed_bytes": 2417664
+    },
+    "model.layers.27.self_attn.k_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.27.self_attn.v_proj": {
+      "bits": 8,
+      "weights": 393216,
+      "packed_bytes": 405504
+    },
+    "model.layers.27.self_attn.o_proj": {
+      "bits": 4,
+      "weights": 2359296,
+      "packed_bytes": 1238016
+    },
+    "model.layers.27.mlp.gate_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5486592
+    },
+    "model.layers.27.mlp.up_proj": {
+      "bits": 4,
+      "weights": 13762560,
+      "packed_bytes": 7206912
+    },
+    "model.layers.27.mlp.down_proj": {
+      "bits": 3,
+      "weights": 13762560,
+      "packed_bytes": 5483520
+    }
+  }
+}

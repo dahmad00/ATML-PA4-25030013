@@ -1,0 +1,12 @@
+{
+  "path": "../atml-pa4-datasets/data/public_locked/c4_development_locked.jsonl.gz",
+  "sha256": "ae4c2f6c4b2347230b9a3aaa80c4982a22c0f8d072356f2366ae8f5575fe6932",
+  "spec": {
+    "manifest": "data/public_locked/c4_development_locked.jsonl.gz",
+    "dataset": "allenai/c4",
+    "subset": "en",
+    "split": "train"
+  },
+  "seed": 6304,
+  "rows": 32
+}

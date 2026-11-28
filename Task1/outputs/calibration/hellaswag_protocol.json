@@ -1,0 +1,9 @@
+{
+  "task": "hellaswag",
+  "version": "1.0",
+  "context": "activity_label + ': ' + ctx_a + ' ' + ctx_b.capitalize(), cleaned",
+  "delimiter": "single space plus any trailing context spaces",
+  "token_boundary": "joint tokenization; separate continuation encoding if the context prefix changes",
+  "normalization": "character count of cleaned ending without delimiter",
+  "reference": "EleutherAI lm-evaluation-harness hellaswag task v1.0"
+}

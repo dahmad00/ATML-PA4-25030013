@@ -1,0 +1,12 @@
+{
+  "path": "../atml-pa4-datasets/data/public_locked/c4_validation_windows_locked.jsonl.gz",
+  "sha256": "0222d16599ff02dd076ea1378373eea72c1dc7617a2104b827753412feac892e",
+  "spec": {
+    "manifest": "data/public_locked/c4_validation_windows_locked.jsonl.gz",
+    "dataset": "allenai/c4",
+    "subset": "en",
+    "split": "validation"
+  },
+  "seed": 6304,
+  "rows": 177
+}

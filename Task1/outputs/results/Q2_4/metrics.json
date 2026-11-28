@@ -1,0 +1,3052 @@
+{
+  "condition": "Q2_4",
+  "plan": {
+    "kind": "quant",
+    "family": "Q2",
+    "full": true,
+    "target_bits": 4,
+    "awq": true,
+    "bits": {
+      "model.layers.0.self_attn.q_proj": 4,
+      "model.layers.0.self_attn.k_proj": 4,
+      "model.layers.0.self_attn.v_proj": 4,
+      "model.layers.0.self_attn.o_proj": 4,
+      "model.layers.0.mlp.gate_proj": 4,
+      "model.layers.0.mlp.up_proj": 4,
+      "model.layers.0.mlp.down_proj": 4,
+      "model.layers.1.self_attn.q_proj": 4,
+      "model.layers.1.self_attn.k_proj": 4,
+      "model.layers.1.self_attn.v_proj": 4,
+      "model.layers.1.self_attn.o_proj": 4,
+      "model.layers.1.mlp.gate_proj": 4,
+      "model.layers.1.mlp.up_proj": 4,
+      "model.layers.1.mlp.down_proj": 4,
+      "model.layers.2.self_attn.q_proj": 4,
+      "model.layers.2.self_attn.k_proj": 4,
+      "model.layers.2.self_attn.v_proj": 4,
+      "model.layers.2.self_attn.o_proj": 4,
+      "model.layers.2.mlp.gate_proj": 4,
+      "model.layers.2.mlp.up_proj": 4,
+      "model.layers.2.mlp.down_proj": 4,
+      "model.layers.3.self_attn.q_proj": 4,
+      "model.layers.3.self_attn.k_proj": 4,
+      "model.layers.3.self_attn.v_proj": 4,
+      "model.layers.3.self_attn.o_proj": 4,
+      "model.layers.3.mlp.gate_proj": 4,
+      "model.layers.3.mlp.up_proj": 4,
+      "model.layers.3.mlp.down_proj": 4,
+      "model.layers.4.self_attn.q_proj": 4,
+      "model.layers.4.self_attn.k_proj": 4,
+      "model.layers.4.self_attn.v_proj": 4,
+      "model.layers.4.self_attn.o_proj": 4,
+      "model.layers.4.mlp.gate_proj": 4,
+      "model.layers.4.mlp.up_proj": 4,
+      "model.layers.4.mlp.down_proj": 4,
+      "model.layers.5.self_attn.q_proj": 4,
+      "model.layers.5.self_attn.k_proj": 4,
+      "model.layers.5.self_attn.v_proj": 4,
+      "model.layers.5.self_attn.o_proj": 4,
+      "model.layers.5.mlp.gate_proj": 4,
+      "model.layers.5.mlp.up_proj": 4,
+      "model.layers.5.mlp.down_proj": 4,
+      "model.layers.6.self_attn.q_proj": 4,
+      "model.layers.6.self_attn.k_proj": 4,
+      "model.layers.6.self_attn.v_proj": 4,
+      "model.layers.6.self_attn.o_proj": 4,
+      "model.layers.6.mlp.gate_proj": 4,
+      "model.layers.6.mlp.up_proj": 4,
+      "model.layers.6.mlp.down_proj": 4,
+      "model.layers.7.self_attn.q_proj": 4,
+      "model.layers.7.self_attn.k_proj": 4,
+      "model.layers.7.self_attn.v_proj": 4,
+      "model.layers.7.self_attn.o_proj": 4,
+      "model.layers.7.mlp.gate_proj": 4,
+      "model.layers.7.mlp.up_proj": 4,
+      "model.layers.7.mlp.down_proj": 4,
+      "model.layers.8.self_attn.q_proj": 4,
+      "model.layers.8.self_attn.k_proj": 4,
+      "model.layers.8.self_attn.v_proj": 4,
+      "model.layers.8.self_attn.o_proj": 4,
+      "model.layers.8.mlp.gate_proj": 4,
+      "model.layers.8.mlp.up_proj": 4,
+      "model.layers.8.mlp.down_proj": 4,
+      "model.layers.9.self_attn.q_proj": 4,
+      "model.layers.9.self_attn.k_proj": 4,
+      "model.layers.9.self_attn.v_proj": 4,
+      "model.layers.9.self_attn.o_proj": 4,
+      "model.layers.9.mlp.gate_proj": 4,
+      "model.layers.9.mlp.up_proj": 4,
+      "model.layers.9.mlp.down_proj": 4,
+      "model.layers.10.self_attn.q_proj": 4,
+      "model.layers.10.self_attn.k_proj": 4,
+      "model.layers.10.self_attn.v_proj": 4,
+      "model.layers.10.self_attn.o_proj": 4,
+      "model.layers.10.mlp.gate_proj": 4,
+      "model.layers.10.mlp.up_proj": 4,
+      "model.layers.10.mlp.down_proj": 4,
+      "model.layers.11.self_attn.q_proj": 4,
+      "model.layers.11.self_attn.k_proj": 4,
+      "model.layers.11.self_attn.v_proj": 4,
+      "model.layers.11.self_attn.o_proj": 4,
+      "model.layers.11.mlp.gate_proj": 4,
+      "model.layers.11.mlp.up_proj": 4,
+      "model.layers.11.mlp.down_proj": 4,
+      "model.layers.12.self_attn.q_proj": 4,
+      "model.layers.12.self_attn.k_proj": 4,
+      "model.layers.12.self_attn.v_proj": 4,
+      "model.layers.12.self_attn.o_proj": 4,
+      "model.layers.12.mlp.gate_proj": 4,
+      "model.layers.12.mlp.up_proj": 4,
+      "model.layers.12.mlp.down_proj": 4,
+      "model.layers.13.self_attn.q_proj": 4,
+      "model.layers.13.self_attn.k_proj": 4,
+      "model.layers.13.self_attn.v_proj": 4,
+      "model.layers.13.self_attn.o_proj": 4,
+      "model.layers.13.mlp.gate_proj": 4,
+      "model.layers.13.mlp.up_proj": 4,
+      "model.layers.13.mlp.down_proj": 4,
+      "model.layers.14.self_attn.q_proj": 4,
+      "model.layers.14.self_attn.k_proj": 4,
+      "model.layers.14.self_attn.v_proj": 4,
+      "model.layers.14.self_attn.o_proj": 4,
+      "model.layers.14.mlp.gate_proj": 4,
+      "model.layers.14.mlp.up_proj": 4,
+      "model.layers.14.mlp.down_proj": 4,
+      "model.layers.15.self_attn.q_proj": 4,
+      "model.layers.15.self_attn.k_proj": 4,
+      "model.layers.15.self_attn.v_proj": 4,
+      "model.layers.15.self_attn.o_proj": 4,
+      "model.layers.15.mlp.gate_proj": 4,
+      "model.layers.15.mlp.up_proj": 4,
+      "model.layers.15.mlp.down_proj": 4,
+      "model.layers.16.self_attn.q_proj": 4,
+      "model.layers.16.self_attn.k_proj": 4,
+      "model.layers.16.self_attn.v_proj": 4,
+      "model.layers.16.self_attn.o_proj": 4,
+      "model.layers.16.mlp.gate_proj": 4,
+      "model.layers.16.mlp.up_proj": 4,
+      "model.layers.16.mlp.down_proj": 4,
+      "model.layers.17.self_attn.q_proj": 4,
+      "model.layers.17.self_attn.k_proj": 4,
+      "model.layers.17.self_attn.v_proj": 4,
+      "model.layers.17.self_attn.o_proj": 4,
+      "model.layers.17.mlp.gate_proj": 4,
+      "model.layers.17.mlp.up_proj": 4,
+      "model.layers.17.mlp.down_proj": 4,
+      "model.layers.18.self_attn.q_proj": 4,
+      "model.layers.18.self_attn.k_proj": 4,
+      "model.layers.18.self_attn.v_proj": 4,
+      "model.layers.18.self_attn.o_proj": 4,
+      "model.layers.18.mlp.gate_proj": 4,
+      "model.layers.18.mlp.up_proj": 4,
+      "model.layers.18.mlp.down_proj": 4,
+      "model.layers.19.self_attn.q_proj": 4,
+      "model.layers.19.self_attn.k_proj": 4,
+      "model.layers.19.self_attn.v_proj": 4,
+      "model.layers.19.self_attn.o_proj": 4,
+      "model.layers.19.mlp.gate_proj": 4,
+      "model.layers.19.mlp.up_proj": 4,
+      "model.layers.19.mlp.down_proj": 4,
+      "model.layers.20.self_attn.q_proj": 4,
+      "model.layers.20.self_attn.k_proj": 4,
+      "model.layers.20.self_attn.v_proj": 4,
+      "model.layers.20.self_attn.o_proj": 4,
+      "model.layers.20.mlp.gate_proj": 4,
+      "model.layers.20.mlp.up_proj": 4,
+      "model.layers.20.mlp.down_proj": 4,
+      "model.layers.21.self_attn.q_proj": 4,
+      "model.layers.21.self_attn.k_proj": 4,
+      "model.layers.21.self_attn.v_proj": 4,
+      "model.layers.21.self_attn.o_proj": 4,
+      "model.layers.21.mlp.gate_proj": 4,
+      "model.layers.21.mlp.up_proj": 4,
+      "model.layers.21.mlp.down_proj": 4,
+      "model.layers.22.self_attn.q_proj": 4,
+      "model.layers.22.self_attn.k_proj": 4,
+      "model.layers.22.self_attn.v_proj": 4,
+      "model.layers.22.self_attn.o_proj": 4,
+      "model.layers.22.mlp.gate_proj": 4,
+      "model.layers.22.mlp.up_proj": 4,
+      "model.layers.22.mlp.down_proj": 4,
+      "model.layers.23.self_attn.q_proj": 4,
+      "model.layers.23.self_attn.k_proj": 4,
+      "model.layers.23.self_attn.v_proj": 4,
+      "model.layers.23.self_attn.o_proj": 4,
+      "model.layers.23.mlp.gate_proj": 4,
+      "model.layers.23.mlp.up_proj": 4,
+      "model.layers.23.mlp.down_proj": 4,
+      "model.layers.24.self_attn.q_proj": 4,
+      "model.layers.24.self_attn.k_proj": 4,
+      "model.layers.24.self_attn.v_proj": 4,
+      "model.layers.24.self_attn.o_proj": 4,
+      "model.layers.24.mlp.gate_proj": 4,
+      "model.layers.24.mlp.up_proj": 4,
+      "model.layers.24.mlp.down_proj": 4,
+      "model.layers.25.self_attn.q_proj": 4,
+      "model.layers.25.self_attn.k_proj": 4,
+      "model.layers.25.self_attn.v_proj": 4,
+      "model.layers.25.self_attn.o_proj": 4,
+      "model.layers.25.mlp.gate_proj": 4,
+      "model.layers.25.mlp.up_proj": 4,
+      "model.layers.25.mlp.down_proj": 4,
+      "model.layers.26.self_attn.q_proj": 4,
+      "model.layers.26.self_attn.k_proj": 4,
+      "model.layers.26.self_attn.v_proj": 4,
+      "model.layers.26.self_attn.o_proj": 4,
+      "model.layers.26.mlp.gate_proj": 4,
+      "model.layers.26.mlp.up_proj": 4,
+      "model.layers.26.mlp.down_proj": 4,
+      "model.layers.27.self_attn.q_proj": 4,
+      "model.layers.27.self_attn.k_proj": 4,
+      "model.layers.27.self_attn.v_proj": 4,
+      "model.layers.27.self_attn.o_proj": 4,
+      "model.layers.27.mlp.gate_proj": 4,
+      "model.layers.27.mlp.up_proj": 4,
+      "model.layers.27.mlp.down_proj": 4
+    }
+  },
+  "status": "completed",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "restore_seconds": 1.0974495336413383,
+  "compression_seconds": 0.2406935915350914,
+  "compression_peak_allocated_gpu_bytes": 3319110144,
+  "storage": {
+    "eligible_weights": 1310195712,
+    "eligible_nonzeros": 1108337565,
+    "nonzero_fraction": 0.8459328288505343,
+    "sparsity": 0.15406717114946566,
+    "dense_fp16_bytes": 3087428608,
+    "uncompressed_bytes": 467037184,
+    "total_packed_bytes": 1153358848,
+    "compression_ratio": 2.676902000928682,
+    "nominal_bits_per_eligible_weight": 4.0,
+    "effective_packed_bits_per_eligible_weight": 4.190651260504202,
+    "estimate": true,
+    "execution": "dense FP16 (zeroed or dequantized weights)",
+    "representation": "group-packed integer codes + FP16 scales + UINT8 zero points + FP16 channel scales (down_proj folded into up_proj group scales)",
+    "projections": {
+      "model.layers.0.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1972365,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.0.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 324135,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.0.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 323606,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.0.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2002182,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.0.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11609010,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.0.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11609747,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.0.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11710103,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.1.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1998201,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.1.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 333239,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.1.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 325659,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.1.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1976826,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.1.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11725394,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.1.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11751986,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.1.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11565357,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.2.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1997816,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.2.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 333307,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.2.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 330301,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.2.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2026615,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.2.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11656966,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.2.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11744722,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.2.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11549893,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.3.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1995893,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.3.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 330138,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.3.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 326925,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.3.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2023246,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.3.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11637522,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.3.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11784539,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.3.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11677335,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.4.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2000176,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.4.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 331842,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.4.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 332795,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.4.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2026143,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.4.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11634277,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.4.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11782346,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.4.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11687542,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.5.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1966695,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.5.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 321352,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.5.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 326302,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.5.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1987062,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.5.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11688684,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.5.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11791480,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.5.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11622510,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.6.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1960858,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.6.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 321105,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.6.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 324178,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.6.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2002796,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.6.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11719701,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.6.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11757647,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.6.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11687189,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.7.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2001382,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.7.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 330830,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.7.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 327986,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.7.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2021680,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.7.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11700668,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.7.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11695412,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.7.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11606870,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.8.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1984838,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.8.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 327774,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.8.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 331241,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.8.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2013589,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.8.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11730308,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.8.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11751422,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.8.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11689193,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.9.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1949968,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.9.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 328119,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.9.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 332328,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.9.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2025296,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.9.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11727156,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.9.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11739208,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.9.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11655785,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.10.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1998067,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.10.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 325815,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.10.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 324217,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.10.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2027809,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.10.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11708824,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.10.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11712013,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.10.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11601255,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.11.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1953431,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.11.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 329079,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.11.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 326356,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.11.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2025419,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.11.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11679035,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.11.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11680245,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.11.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11646888,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.12.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1959514,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.12.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 328173,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.12.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 331201,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.12.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2026770,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.12.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11655858,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.12.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11674156,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.12.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11555140,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.13.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1962875,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.13.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 332346,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.13.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 325880,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.13.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2026928,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.13.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11692240,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.13.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11671293,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.13.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11629796,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.14.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1974197,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.14.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 331154,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.14.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 324395,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.14.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2019722,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.14.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11661124,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.14.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11671815,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.14.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11561802,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.15.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1986148,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.15.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 329662,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.15.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 322466,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.15.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2017625,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.15.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11633114,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.15.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11647368,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.15.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11591901,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.16.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1965816,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.16.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 328129,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.16.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 327970,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.16.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2020140,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.16.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11618841,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.16.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11631953,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.16.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11581735,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.17.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1999295,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.17.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 330689,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.17.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 328658,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.17.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2014200,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.17.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11610694,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.17.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11619451,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.17.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11616322,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.18.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1967609,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.18.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 331556,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.18.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 330399,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.18.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2018812,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.18.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11576907,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.18.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11584469,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.18.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11587167,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.19.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1971261,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.19.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 330715,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.19.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 312899,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.19.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2023001,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.19.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11499777,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.19.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11514890,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.19.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11456155,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.20.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1958957,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.20.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 328584,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.20.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 309568,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.20.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2017774,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.20.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11626339,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.20.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11648660,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.20.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11667014,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.21.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1959980,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.21.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 330265,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.21.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 320812,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.21.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2017993,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.21.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11577074,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.21.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11608787,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.21.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11620808,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.22.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1954497,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.22.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 326737,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.22.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 278920,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.22.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2018575,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.22.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11573402,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.22.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11581284,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.22.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11640232,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.23.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1939675,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.23.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 321577,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.23.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 256877,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.23.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2016129,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.23.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11650160,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.23.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11644666,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.23.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11709762,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.24.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1921914,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.24.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 321295,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.24.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 276239,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.24.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2025636,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.24.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11712161,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.24.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11695589,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.24.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11778220,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.25.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1933923,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.25.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 317788,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.25.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 272412,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.25.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2024288,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.25.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11725779,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.25.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11680624,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.25.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11776370,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.26.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1824912,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.26.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 314167,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.26.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 287152,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.26.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2027080,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.26.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11729887,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.26.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11655968,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.26.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11777829,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      },
+      "model.layers.27.self_attn.q_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 1817694,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.27.self_attn.k_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 311660,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.27.self_attn.v_proj": {
+        "shape": [
+          256,
+          1536
+        ],
+        "weights": 393216,
+        "nonzeros": 282494,
+        "nominal_bits": 4,
+        "packed_bytes": 208896,
+        "code_bytes": 196608,
+        "scale_bytes": 6144,
+        "zero_point_bytes": 3072,
+        "compensation_bytes": 3072
+      },
+      "model.layers.27.self_attn.o_proj": {
+        "shape": [
+          1536,
+          1536
+        ],
+        "weights": 2359296,
+        "nonzeros": 2027338,
+        "nominal_bits": 4,
+        "packed_bytes": 1238016,
+        "code_bytes": 1179648,
+        "scale_bytes": 36864,
+        "zero_point_bytes": 18432,
+        "compensation_bytes": 3072
+      },
+      "model.layers.27.mlp.gate_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11724690,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.27.mlp.up_proj": {
+        "shape": [
+          8960,
+          1536
+        ],
+        "weights": 13762560,
+        "nonzeros": 11629219,
+        "nominal_bits": 4,
+        "packed_bytes": 7206912,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 3072
+      },
+      "model.layers.27.mlp.down_proj": {
+        "shape": [
+          1536,
+          8960
+        ],
+        "weights": 13762560,
+        "nonzeros": 11290742,
+        "nominal_bits": 4,
+        "packed_bytes": 7203840,
+        "code_bytes": 6881280,
+        "scale_bytes": 215040,
+        "zero_point_bytes": 107520,
+        "compensation_bytes": 0
+      }
+    }
+  },
+  "benchmark": {
+    "lengths": {
+      "512": {
+        "prefill_seconds": [
+          0.040215104818344116,
+          0.0384657084941864,
+          0.03765393793582916,
+          0.04194895923137665,
+          0.037703968584537506
+        ],
+        "decode_seconds": [
+          2.2072703912854195,
+          2.263891279697418,
+          2.289017252624035,
+          2.2523706927895546,
+          2.2281320616602898
+        ],
+        "prefill_median_seconds": 0.0384657084941864,
+        "prefill_mean_seconds": 0.03919753581285477,
+        "decode_median_seconds": 2.2523706927895546,
+        "decode_mean_seconds": 2.2481363356113433,
+        "decode_ms_per_token": 35.19329207483679,
+        "decode_tokens_per_second": 28.414505749378307,
+        "warmups": 2,
+        "repetitions": 5,
+        "decode_tokens": 64,
+        "batch_size": 1
+      },
+      "2048": {
+        "prefill_seconds": [
+          0.10328221321105957,
+          0.10392071306705475,
+          0.10355602204799652,
+          0.10383421182632446,
+          0.10424094647169113
+        ],
+        "decode_seconds": [
+          2.2025969699025154,
+          2.2750543877482414,
+          2.208362065255642,
+          2.3732287138700485,
+          2.429380990564823
+        ],
+        "prefill_median_seconds": 0.10383421182632446,
+        "prefill_mean_seconds": 0.10376682132482529,
+        "decode_median_seconds": 2.2750543877482414,
+        "decode_mean_seconds": 2.297724625468254,
+        "decode_ms_per_token": 35.54772480856627,
+        "decode_tokens_per_second": 28.131195607743102,
+        "warmups": 2,
+        "repetitions": 5,
+        "decode_tokens": 64,
+        "batch_size": 1
+      }
+    },
+    "peak_allocated_gpu_bytes": 3291934208,
+    "timing_unit": "seconds",
+    "timing": "CUDA synchronized wall-clock; fixed greedy cache decode"
+  },
+  "wikitext": {
+    "scored_tokens": 50000,
+    "windows": 437,
+    "mean_nll": 2.898694653253555,
+    "perplexity": 18.15043728491755
+  },
+  "c4": {
+    "scored_tokens": 50000,
+    "windows": 177,
+    "mean_nll": 2.778280720601082,
+    "perplexity": 16.091331657015292
+  },
+  "hellaswag": {
+    "examples": 2000,
+    "accuracy": 0.4915,
+    "acc_norm": 0.674
+  },
+  "evaluation_seconds": 115.23872876912355,
+  "evaluation_peak_allocated_gpu_bytes": 3195944448
+}

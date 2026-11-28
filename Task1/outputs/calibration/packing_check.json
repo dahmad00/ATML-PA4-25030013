@@ -1,0 +1,30 @@
+{
+  "2": {
+    "roundtrip": true,
+    "code_bytes": 128,
+    "scale_bytes": 8,
+    "zero_point_bytes": 4,
+    "compensation_bytes": 0
+  },
+  "3": {
+    "roundtrip": true,
+    "code_bytes": 192,
+    "scale_bytes": 8,
+    "zero_point_bytes": 4,
+    "compensation_bytes": 0
+  },
+  "4": {
+    "roundtrip": true,
+    "code_bytes": 256,
+    "scale_bytes": 8,
+    "zero_point_bytes": 4,
+    "compensation_bytes": 0
+  },
+  "8": {
+    "roundtrip": true,
+    "code_bytes": 512,
+    "scale_bytes": 8,
+    "zero_point_bytes": 4,
+    "compensation_bytes": 0
+  }
+}

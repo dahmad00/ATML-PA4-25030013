@@ -1,0 +1,9 @@
+{
+  "activation_seconds": 14.474839642643929,
+  "probe_seconds": 15.831612698733807,
+  "allocation_seconds": 0.2106194645166397,
+  "reconstruction_seconds": 3.2600367292761803,
+  "development_seconds": 10.932417400181293,
+  "peak_allocated_gpu_bytes": 3689967104,
+  "total_seconds": 44.70952593535185
+}

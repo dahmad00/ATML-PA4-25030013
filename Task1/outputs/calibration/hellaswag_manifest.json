@@ -1,0 +1,11 @@
+{
+  "path": "../atml-pa4-datasets/data/public_locked/hellaswag_val_locked.jsonl.gz",
+  "sha256": "55ffeafa5720fa61cdf1e95b1c4ba3487fe5cf368390108ea5d622f8c44fff72",
+  "spec": {
+    "manifest": "data/public_locked/hellaswag_val_locked.jsonl.gz",
+    "dataset": "Rowan/hellaswag",
+    "split": "validation"
+  },
+  "seed": 6304,
+  "rows": 2000
+}

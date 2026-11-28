@@ -1,0 +1,12 @@
+{
+  "path": "../atml-pa4-datasets/data/public_locked/c4_calibration_locked.jsonl.gz",
+  "sha256": "1078b524179d8605470350f565d88aa286743f94622f724b68b4aa305489c25a",
+  "spec": {
+    "manifest": "data/public_locked/c4_calibration_locked.jsonl.gz",
+    "dataset": "allenai/c4",
+    "subset": "en",
+    "split": "train"
+  },
+  "seed": 6304,
+  "rows": 128
+}

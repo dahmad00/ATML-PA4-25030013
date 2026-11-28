@@ -1,0 +1,54 @@
+seed: 6304
+model: Qwen/Qwen2.5-1.5B
+revision_lock: data/local_source_revisions.json
+attention_backend: sdpa
+device: cuda
+data_dir: ../atml-pa4-datasets
+output_dir: outputs
+data:
+  calibration:
+    manifest: data/public_locked/c4_calibration_locked.jsonl.gz
+    dataset: allenai/c4
+    subset: en
+    split: train
+  development:
+    manifest: data/public_locked/c4_development_locked.jsonl.gz
+    dataset: allenai/c4
+    subset: en
+    split: train
+  wikitext:
+    manifest: data/public_locked/wikitext2_test_windows_locked.jsonl.gz
+    dataset: Salesforce/wikitext
+    subset: wikitext-2-raw-v1
+    split: test
+  c4:
+    manifest: data/public_locked/c4_validation_windows_locked.jsonl.gz
+    dataset: allenai/c4
+    subset: en
+    split: validation
+  hellaswag:
+    manifest: data/public_locked/hellaswag_val_locked.jsonl.gz
+    dataset: Rowan/hellaswag
+    split: validation
+calibration:
+  sequences: 128
+  dev_sequences: 32
+  sequence_length: 512
+  reconstruction_rows_per_sequence: 4
+  awq_alphas: [0.0, 0.25, 0.5, 0.75, 1.0]
+  pruning_probe: 0.5
+  sparsity_bounds: [0.10, 0.85]
+  group_size: 128
+evaluation:
+  scored_tokens: 50000
+  hellaswag_full: 2000
+  hellaswag_subset: 512
+  logits_chunk: 64
+benchmark:
+  prompt_lengths: [512, 2048]
+  decode_tokens: 64
+  warmups: 2
+  repetitions: 5
+analysis:
+  bootstrap_samples: 2000
+  qualitative_cases: 32

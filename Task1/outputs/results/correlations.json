@@ -1,0 +1,26 @@
+{
+  "P3_50": {
+    "sensitivity_vs_allocation_pearson": -0.9507769268534297
+  },
+  "P3_75": {
+    "sensitivity_vs_allocation_pearson": -0.928473343338203
+  },
+  "Q3_4": {
+    "sensitivity_vs_allocation_pearson": 0.2972756368426484
+  },
+  "Q3_3": {
+    "sensitivity_vs_allocation_pearson": 0.32718902226534047
+  },
+  "prune": {
+    "development_relative_mse": 0.9999413289318287,
+    "wikitext_mean_nll": 0.8305821807708185,
+    "c4_mean_nll": 0.8228354543858157,
+    "hellaswag_512_acc_norm": -0.6570250183331726
+  },
+  "quant": {
+    "development_relative_mse": 0.9999879876154576,
+    "wikitext_mean_nll": 0.883587947643968,
+    "c4_mean_nll": 0.8802363007207396,
+    "hellaswag_512_acc_norm": -0.8385303082725188
+  }
+}
