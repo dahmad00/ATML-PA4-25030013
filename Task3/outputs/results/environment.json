@@ -1,0 +1,95 @@
+{
+  "teacher": "Qwen/Qwen2.5-1.5B-Instruct",
+  "student": "Qwen/Qwen2.5-0.5B-Instruct",
+  "teacher_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "student_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+  "tokenizer_init": "{'vocab_file': '/root/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/vocab.json', 'merges_file': '/root/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/merges.txt', 'unk_token': None, 'bos_token': None, 'eos_token': AddedToken(\"<|im_end|>\", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True), 'pad_token': AddedToken(\"<|endoftext|>\", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True), 'add_bos_token': False, 'add_prefix_space': False, 'additional_special_tokens': ['<|im_start|>', '<|im_end|>', '<|object_ref_start|>', '<|object_ref_end|>', '<|box_start|>', '<|box_end|>', '<|quad_start|>', '<|quad_end|>', '<|vision_start|>', '<|vision_end|>', '<|vision_pad|>', '<|image_pad|>', '<|video_pad|>'], 'chat_template': '{%- if tools %}\\n    {{- \\'<|im_start|>system\\\\n\\' }}\\n    {%- if messages[0][\\'role\\'] == \\'system\\' %}\\n        {{- messages[0][\\'content\\'] }}\\n    {%- else %}\\n        {{- \\'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.\\' }}\\n    {%- endif %}\\n    {{- \"\\\\n\\\\n# Tools\\\\n\\\\nYou may call one or more functions to assist with the user query.\\\\n\\\\nYou are provided with function signatures within <tools></tools> XML tags:\\\\n<tools>\" }}\\n    {%- for tool in tools %}\\n        {{- \"\\\\n\" }}\\n        {{- tool | tojson }}\\n    {%- endfor %}\\n    {{- \"\\\\n</tools>\\\\n\\\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\\\n<tool_call>\\\\n{\\\\\"name\\\\\": <function-name>, \\\\\"arguments\\\\\": <args-json-object>}\\\\n</tool_call><|im_end|>\\\\n\" }}\\n{%- else %}\\n    {%- if messages[0][\\'role\\'] == \\'system\\' %}\\n        {{- \\'<|im_start|>system\\\\n\\' + messages[0][\\'content\\'] + \\'<|im_end|>\\\\n\\' }}\\n    {%- else %}\\n        {{- \\'<|im_start|>system\\\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\\\n\\' }}\\n    {%- endif %}\\n{%- endif %}\\n{%- for message in messages %}\\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\\n        {{- \\'<|im_start|>\\' + message.role + \\'\\\\n\\' + message.content + \\'<|im_end|>\\' + \\'\\\\n\\' }}\\n    {%- elif message.role == \"assistant\" %}\\n        {{- \\'<|im_start|>\\' + message.role }}\\n        {%- if message.content %}\\n            {{- \\'\\\\n\\' + message.content }}\\n        {%- endif %}\\n        {%- for tool_call in message.tool_calls %}\\n            {%- if tool_call.function is defined %}\\n                {%- set tool_call = tool_call.function %}\\n            {%- endif %}\\n            {{- \\'\\\\n<tool_call>\\\\n{\"name\": \"\\' }}\\n            {{- tool_call.name }}\\n            {{- \\'\", \"arguments\": \\' }}\\n            {{- tool_call.arguments | tojson }}\\n            {{- \\'}\\\\n</tool_call>\\' }}\\n        {%- endfor %}\\n        {{- \\'<|im_end|>\\\\n\\' }}\\n    {%- elif message.role == \"tool\" %}\\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\\n            {{- \\'<|im_start|>user\\' }}\\n        {%- endif %}\\n        {{- \\'\\\\n<tool_response>\\\\n\\' }}\\n        {{- message.content }}\\n        {{- \\'\\\\n</tool_response>\\' }}\\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\\n            {{- \\'<|im_end|>\\\\n\\' }}\\n        {%- endif %}\\n    {%- endif %}\\n{%- endfor %}\\n{%- if add_generation_prompt %}\\n    {{- \\'<|im_start|>assistant\\\\n\\' }}\\n{%- endif %}\\n', 'clean_up_tokenization_spaces': False, 'errors': 'replace', 'model_max_length': 131072, 'split_special_tokens': False, 'name_or_path': 'Qwen/Qwen2.5-1.5B-Instruct'}",
+  "eos_ids": [
+    151643,
+    151645
+  ],
+  "torch": "2.4.1+cu124",
+  "transformers": "4.57.1",
+  "cuda": "12.4",
+  "gpu": "NVIDIA RTX A5000",
+  "precision": "FP16",
+  "attention_backend": "sdpa",
+  "teacher_parameters": 1543714304,
+  "student_parameters": 494032768,
+  "config": {
+    "teacher": "Qwen/Qwen2.5-1.5B-Instruct",
+    "student": "Qwen/Qwen2.5-0.5B-Instruct",
+    "teacher_revision": "main",
+    "student_revision": "main",
+    "attention_backend": "sdpa",
+    "seed": 6304,
+    "seeds": [
+      6304,
+      6305
+    ],
+    "methods": [
+      "off_policy",
+      "on_policy"
+    ],
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0,
+      "targets": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj"
+      ]
+    },
+    "training": {
+      "quotas": {
+        "math": 30000,
+        "short": 10000
+      },
+      "caps": {
+        "math": 192,
+        "short": 32
+      },
+      "update_tokens": 256,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "clip": 1.0
+    },
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "gammas": [
+        2,
+        4
+      ],
+      "speed_cap": 64,
+      "answer_caps": {
+        "math": 512,
+        "short": 32
+      },
+      "repetitions": 2,
+      "fixed_math_prompts": 24,
+      "prefix_positions": 32,
+      "long_cap": 192,
+      "timing_repetitions": 5,
+      "isolated_lengths": [
+        64,
+        256,
+        512,
+        1024
+      ],
+      "bootstrap": 2000
+    },
+    "data": {
+      "root": "/workspace/ATML-PA4-25030013/Task3/../atml-pa4-datasets",
+      "math_train": "data/public_manifests/gsm8k_train_ids.jsonl",
+      "math_test": "data/public_manifests/gsm8k_test_ids.jsonl",
+      "short_train": "data/short_form/short_train.jsonl",
+      "short_test": "data/short_form/short_test.jsonl",
+      "prefix_bank": "data/prefix_banks/prefix_banks_locked.jsonl.gz"
+    },
+    "output": "/workspace/ATML-PA4-25030013/Task3/outputs"
+  }
+}

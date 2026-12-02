@@ -1,0 +1,41 @@
+teacher: Qwen/Qwen2.5-1.5B-Instruct
+student: Qwen/Qwen2.5-0.5B-Instruct
+teacher_revision: main
+student_revision: main
+attention_backend: sdpa
+seed: 6304
+seeds: [6304, 6305]
+methods: [off_policy, on_policy]
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0
+  targets: [q_proj, k_proj, v_proj, o_proj]
+training:
+  quotas: {math: 30000, short: 10000}
+  caps: {math: 192, short: 32}
+  update_tokens: 256
+  lr: 0.0003
+  weight_decay: 0.01
+  clip: 1.0
+sampling:
+  temperature: 1.0
+  top_p: 1.0
+  gammas: [2, 4]
+  speed_cap: 64
+  answer_caps: {math: 512, short: 32}
+  repetitions: 2
+  fixed_math_prompts: 24
+  prefix_positions: 32
+  long_cap: 192
+  timing_repetitions: 5
+  isolated_lengths: [64, 256, 512, 1024]
+  bootstrap: 2000
+data:
+  root: ../atml-pa4-datasets
+  math_train: data/public_manifests/gsm8k_train_ids.jsonl
+  math_test: data/public_manifests/gsm8k_test_ids.jsonl
+  short_train: data/short_form/short_train.jsonl
+  short_test: data/short_form/short_test.jsonl
+  prefix_bank: data/prefix_banks/prefix_banks_locked.jsonl.gz
+output: outputs

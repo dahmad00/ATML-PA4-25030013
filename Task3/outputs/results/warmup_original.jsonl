@@ -1,0 +1,8 @@
+{"label": "original", "workload": "eos", "gamma": 2, "mode": "target", "warmup_repetitions": 2, "seconds": 3.8678698090079706}
+{"label": "original", "workload": "eos", "gamma": 2, "mode": "speculative", "warmup_repetitions": 2, "seconds": 3.7541885690006893}
+{"label": "original", "workload": "eos", "gamma": 4, "mode": "target", "warmup_repetitions": 2, "seconds": 3.049762231996283}
+{"label": "original", "workload": "eos", "gamma": 4, "mode": "speculative", "warmup_repetitions": 2, "seconds": 4.051081229990814}
+{"label": "original", "workload": "fixed", "gamma": 2, "mode": "target", "warmup_repetitions": 2, "seconds": 3.062579645004007}
+{"label": "original", "workload": "fixed", "gamma": 2, "mode": "speculative", "warmup_repetitions": 2, "seconds": 3.34045496500039}
+{"label": "original", "workload": "fixed", "gamma": 4, "mode": "target", "warmup_repetitions": 2, "seconds": 3.0774158670101315}
+{"label": "original", "workload": "fixed", "gamma": 4, "mode": "speculative", "warmup_repetitions": 2, "seconds": 3.5835266820067773}

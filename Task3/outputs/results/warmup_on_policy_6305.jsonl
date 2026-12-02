@@ -1,0 +1,8 @@
+{"label": "on_policy_6305", "workload": "eos", "gamma": 2, "mode": "target", "warmup_repetitions": 2, "seconds": 3.5389756049989955}
+{"label": "on_policy_6305", "workload": "eos", "gamma": 2, "mode": "speculative", "warmup_repetitions": 2, "seconds": 3.595351990996278}
+{"label": "on_policy_6305", "workload": "eos", "gamma": 4, "mode": "target", "warmup_repetitions": 2, "seconds": 2.985953133989824}
+{"label": "on_policy_6305", "workload": "eos", "gamma": 4, "mode": "speculative", "warmup_repetitions": 2, "seconds": 3.617809725998086}
+{"label": "on_policy_6305", "workload": "fixed", "gamma": 2, "mode": "target", "warmup_repetitions": 2, "seconds": 3.496259656007169}
+{"label": "on_policy_6305", "workload": "fixed", "gamma": 2, "mode": "speculative", "warmup_repetitions": 2, "seconds": 3.545110741004464}
+{"label": "on_policy_6305", "workload": "fixed", "gamma": 4, "mode": "target", "warmup_repetitions": 2, "seconds": 2.939204426991637}
+{"label": "on_policy_6305", "workload": "fixed", "gamma": 4, "mode": "speculative", "warmup_repetitions": 2, "seconds": 3.404806222009938}

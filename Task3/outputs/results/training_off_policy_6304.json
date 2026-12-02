@@ -1,0 +1,24 @@
+{
+  "label": "off_policy_6304",
+  "seed": 6304,
+  "method": "off_policy",
+  "quota": {
+    "math": 30000,
+    "short": 10000
+  },
+  "updates": 157,
+  "skipped_updates": 0,
+  "successful_updates": 157,
+  "presentations": 835,
+  "adapter_parameters": 1081344,
+  "total_parameters": 495114112,
+  "seconds": 2292.3027171400026,
+  "peak_gpu_bytes": 5271638528,
+  "costs": {
+    "initialization": 1.5527654990000883,
+    "teacher_generation": 2133.471071619002,
+    "teacher_scoring": 37.81732553995971,
+    "student_forward_backward": 109.0335593658674,
+    "optimizer": 1.001846988016041
+  }
+}

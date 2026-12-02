@@ -1,0 +1,558 @@
+{
+  "correct": {
+    "chi_square": 17.763490242978882,
+    "p_value": 0.88420796096435,
+    "n": 100000,
+    "min_expected": 750.0000270083546,
+    "joint": [
+      {
+        "sequence": [
+          0,
+          0,
+          0
+        ],
+        "probability": 0.10562498867511749,
+        "expected": 10562.498828163374,
+        "observed": 10438
+      },
+      {
+        "sequence": [
+          0,
+          0,
+          1
+        ],
+        "probability": 0.032499998807907104,
+        "expected": 3249.9998686835174,
+        "observed": 3265
+      },
+      {
+        "sequence": [
+          0,
+          0,
+          2
+        ],
+        "probability": 0.024375000968575478,
+        "expected": 2437.500087777152,
+        "observed": 2450
+      },
+      {
+        "sequence": [
+          0,
+          1,
+          0
+        ],
+        "probability": 0.007500000298023224,
+        "expected": 750.0000270083546,
+        "observed": 759
+      },
+      {
+        "sequence": [
+          0,
+          1,
+          1
+        ],
+        "probability": 0.032499998807907104,
+        "expected": 3249.9998686835174,
+        "observed": 3268
+      },
+      {
+        "sequence": [
+          0,
+          1,
+          2
+        ],
+        "probability": 0.010000000707805157,
+        "expected": 1000.0000670552251,
+        "observed": 1015
+      },
+      {
+        "sequence": [
+          0,
+          2,
+          0
+        ],
+        "probability": 0.007500000298023224,
+        "expected": 750.0000270083546,
+        "observed": 774
+      },
+      {
+        "sequence": [
+          0,
+          2,
+          1
+        ],
+        "probability": 0.00937500037252903,
+        "expected": 937.5000337604432,
+        "observed": 964
+      },
+      {
+        "sequence": [
+          0,
+          2,
+          2
+        ],
+        "probability": 0.020625000819563866,
+        "expected": 2062.500074272975,
+        "observed": 2064
+      },
+      {
+        "sequence": [
+          1,
+          0,
+          0
+        ],
+        "probability": 0.03412500023841858,
+        "expected": 3412.5000111293048,
+        "observed": 3333
+      },
+      {
+        "sequence": [
+          1,
+          0,
+          1
+        ],
+        "probability": 0.010500000789761543,
+        "expected": 1050.0000750645993,
+        "observed": 1049
+      },
+      {
+        "sequence": [
+          1,
+          0,
+          2
+        ],
+        "probability": 0.007875001057982445,
+        "expected": 787.500102864578,
+        "observed": 819
+      },
+      {
+        "sequence": [
+          1,
+          1,
+          0
+        ],
+        "probability": 0.03412500023841858,
+        "expected": 3412.5000111293048,
+        "observed": 3420
+      },
+      {
+        "sequence": [
+          1,
+          1,
+          1
+        ],
+        "probability": 0.14787499606609344,
+        "expected": 14787.499551521616,
+        "observed": 14618
+      },
+      {
+        "sequence": [
+          1,
+          1,
+          2
+        ],
+        "probability": 0.045499999076128006,
+        "expected": 4549.99989066273,
+        "observed": 4533
+      },
+      {
+        "sequence": [
+          1,
+          2,
+          0
+        ],
+        "probability": 0.014000000432133675,
+        "expected": 1400.0000379979608,
+        "observed": 1445
+      },
+      {
+        "sequence": [
+          1,
+          2,
+          1
+        ],
+        "probability": 0.017500000074505806,
+        "expected": 1750.0000009313226,
+        "observed": 1726
+      },
+      {
+        "sequence": [
+          1,
+          2,
+          2
+        ],
+        "probability": 0.03849999979138374,
+        "expected": 3849.9999647960067,
+        "observed": 3897
+      },
+      {
+        "sequence": [
+          2,
+          0,
+          0
+        ],
+        "probability": 0.052000001072883606,
+        "expected": 5200.000087916851,
+        "observed": 5141
+      },
+      {
+        "sequence": [
+          2,
+          0,
+          1
+        ],
+        "probability": 0.01600000075995922,
+        "expected": 1600.0000700354574,
+        "observed": 1666
+      },
+      {
+        "sequence": [
+          2,
+          0,
+          2
+        ],
+        "probability": 0.012000001035630703,
+        "expected": 1200.0000990927215,
+        "observed": 1218
+      },
+      {
+        "sequence": [
+          2,
+          1,
+          0
+        ],
+        "probability": 0.015000000596046448,
+        "expected": 1500.000054016709,
+        "observed": 1526
+      },
+      {
+        "sequence": [
+          2,
+          1,
+          1
+        ],
+        "probability": 0.06499999761581421,
+        "expected": 6499.999737367035,
+        "observed": 6589
+      },
+      {
+        "sequence": [
+          2,
+          1,
+          2
+        ],
+        "probability": 0.020000001415610313,
+        "expected": 2000.0001341104503,
+        "observed": 2013
+      },
+      {
+        "sequence": [
+          2,
+          2,
+          0
+        ],
+        "probability": 0.04400000348687172,
+        "expected": 4400.000332295894,
+        "observed": 4342
+      },
+      {
+        "sequence": [
+          2,
+          2,
+          1
+        ],
+        "probability": 0.055000003427267075,
+        "expected": 5500.00032223761,
+        "observed": 5554
+      },
+      {
+        "sequence": [
+          2,
+          2,
+          2
+        ],
+        "probability": 0.1210000067949295,
+        "expected": 12100.000634416936,
+        "observed": 12114
+      }
+    ]
+  },
+  "incorrect_p_residual": {
+    "chi_square": 24644.63783072582,
+    "p_value": 0.0,
+    "n": 100000,
+    "min_expected": 750.0000270083546,
+    "joint": [
+      {
+        "sequence": [
+          0,
+          0,
+          0
+        ],
+        "probability": 0.10562498867511749,
+        "expected": 10562.498828163374,
+        "observed": 8212
+      },
+      {
+        "sequence": [
+          0,
+          0,
+          1
+        ],
+        "probability": 0.032499998807907104,
+        "expected": 3249.9998686835174,
+        "observed": 4354
+      },
+      {
+        "sequence": [
+          0,
+          0,
+          2
+        ],
+        "probability": 0.024375000968575478,
+        "expected": 2437.500087777152,
+        "observed": 3365
+      },
+      {
+        "sequence": [
+          0,
+          1,
+          0
+        ],
+        "probability": 0.007500000298023224,
+        "expected": 750.0000270083546,
+        "observed": 1892
+      },
+      {
+        "sequence": [
+          0,
+          1,
+          1
+        ],
+        "probability": 0.032499998807907104,
+        "expected": 3249.9998686835174,
+        "observed": 5702
+      },
+      {
+        "sequence": [
+          0,
+          1,
+          2
+        ],
+        "probability": 0.010000000707805157,
+        "expected": 1000.0000670552251,
+        "observed": 2521
+      },
+      {
+        "sequence": [
+          0,
+          2,
+          0
+        ],
+        "probability": 0.007500000298023224,
+        "expected": 750.0000270083546,
+        "observed": 1807
+      },
+      {
+        "sequence": [
+          0,
+          2,
+          1
+        ],
+        "probability": 0.00937500037252903,
+        "expected": 937.5000337604432,
+        "observed": 2104
+      },
+      {
+        "sequence": [
+          0,
+          2,
+          2
+        ],
+        "probability": 0.020625000819563866,
+        "expected": 2062.500074272975,
+        "observed": 3703
+      },
+      {
+        "sequence": [
+          1,
+          0,
+          0
+        ],
+        "probability": 0.03412500023841858,
+        "expected": 3412.5000111293048,
+        "observed": 4572
+      },
+      {
+        "sequence": [
+          1,
+          0,
+          1
+        ],
+        "probability": 0.010500000789761543,
+        "expected": 1050.0000750645993,
+        "observed": 2180
+      },
+      {
+        "sequence": [
+          1,
+          0,
+          2
+        ],
+        "probability": 0.007875001057982445,
+        "expected": 787.500102864578,
+        "observed": 1608
+      },
+      {
+        "sequence": [
+          1,
+          1,
+          0
+        ],
+        "probability": 0.03412500023841858,
+        "expected": 3412.5000111293048,
+        "observed": 3626
+      },
+      {
+        "sequence": [
+          1,
+          1,
+          1
+        ],
+        "probability": 0.14787499606609344,
+        "expected": 14787.499551521616,
+        "observed": 9027
+      },
+      {
+        "sequence": [
+          1,
+          1,
+          2
+        ],
+        "probability": 0.045499999076128006,
+        "expected": 4549.99989066273,
+        "observed": 4952
+      },
+      {
+        "sequence": [
+          1,
+          2,
+          0
+        ],
+        "probability": 0.014000000432133675,
+        "expected": 1400.0000379979608,
+        "observed": 2716
+      },
+      {
+        "sequence": [
+          1,
+          2,
+          1
+        ],
+        "probability": 0.017500000074505806,
+        "expected": 1750.0000009313226,
+        "observed": 3031
+      },
+      {
+        "sequence": [
+          1,
+          2,
+          2
+        ],
+        "probability": 0.03849999979138374,
+        "expected": 3849.9999647960067,
+        "observed": 5362
+      },
+      {
+        "sequence": [
+          2,
+          0,
+          0
+        ],
+        "probability": 0.052000001072883606,
+        "expected": 5200.000087916851,
+        "observed": 4335
+      },
+      {
+        "sequence": [
+          2,
+          0,
+          1
+        ],
+        "probability": 0.01600000075995922,
+        "expected": 1600.0000700354574,
+        "observed": 2164
+      },
+      {
+        "sequence": [
+          2,
+          0,
+          2
+        ],
+        "probability": 0.012000001035630703,
+        "expected": 1200.0000990927215,
+        "observed": 1636
+      },
+      {
+        "sequence": [
+          2,
+          1,
+          0
+        ],
+        "probability": 0.015000000596046448,
+        "expected": 1500.000054016709,
+        "observed": 1714
+      },
+      {
+        "sequence": [
+          2,
+          1,
+          1
+        ],
+        "probability": 0.06499999761581421,
+        "expected": 6499.999737367035,
+        "observed": 4765
+      },
+      {
+        "sequence": [
+          2,
+          1,
+          2
+        ],
+        "probability": 0.020000001415610313,
+        "expected": 2000.0001341104503,
+        "observed": 2424
+      },
+      {
+        "sequence": [
+          2,
+          2,
+          0
+        ],
+        "probability": 0.04400000348687172,
+        "expected": 4400.000332295894,
+        "observed": 3157
+      },
+      {
+        "sequence": [
+          2,
+          2,
+          1
+        ],
+        "probability": 0.055000003427267075,
+        "expected": 5500.00032223761,
+        "observed": 3588
+      },
+      {
+        "sequence": [
+          2,
+          2,
+          2
+        ],
+        "probability": 0.1210000067949295,
+        "expected": 12100.000634416936,
+        "observed": 5483
+      }
+    ]
+  }
+}

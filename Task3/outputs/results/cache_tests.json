@@ -1,0 +1,382 @@
+{
+  "metrics": [
+    {
+      "model": "target",
+      "split_max_error": 0.1884765625,
+      "rollback_max_error": 0.0,
+      "padded_max_error": 0.16015625
+    },
+    {
+      "model": "draft",
+      "split_max_error": 0.2646484375,
+      "rollback_max_error": 0.0,
+      "padded_max_error": 0.109375
+    }
+  ],
+  "cases": [
+    {
+      "gamma": 1,
+      "cap": 1,
+      "response": [
+        1249
+      ],
+      "stats": {
+        "seconds": 0.23033662200032268,
+        "prefill_seconds": 0.06801835499936715,
+        "target_prefill_seconds": 0.03661364100116771,
+        "draft_prefill_seconds": 0.031348442993476056,
+        "decode_seconds": 0.16231826700095553,
+        "target_passes": 1,
+        "draft_passes": 2,
+        "prefill_target_passes": 1,
+        "prefill_draft_passes": 1,
+        "accepted": 1,
+        "examined": 1,
+        "proposed": 1,
+        "verifications": 1,
+        "eos": false,
+        "truncated": true,
+        "rounds": [
+          {
+            "accepted": 1,
+            "examined": 1,
+            "proposed": 1,
+            "emitted": 1,
+            "bonus": false,
+            "rejected": false,
+            "draft_seconds": 0.07308094299514778,
+            "target_seconds": 0.0305798949993914,
+            "sampling_seconds": 0.004468818995519541,
+            "rollback_seconds": 7.335499685723335e-05,
+            "round_seconds": 0.16230386600364,
+            "target_cache": 95,
+            "draft_cache": 94
+          }
+        ]
+      }
+    },
+    {
+      "gamma": 2,
+      "cap": 3,
+      "response": [
+        18315,
+        295,
+        702
+      ],
+      "stats": {
+        "seconds": 0.3832563489995664,
+        "prefill_seconds": 0.05705878599837888,
+        "target_prefill_seconds": 0.029273993000970222,
+        "draft_prefill_seconds": 0.027730154994060285,
+        "decode_seconds": 0.3261975630011875,
+        "target_passes": 3,
+        "draft_passes": 6,
+        "prefill_target_passes": 1,
+        "prefill_draft_passes": 1,
+        "accepted": 2,
+        "examined": 3,
+        "proposed": 4,
+        "verifications": 2,
+        "eos": false,
+        "truncated": true,
+        "rounds": [
+          {
+            "accepted": 0,
+            "examined": 1,
+            "proposed": 2,
+            "emitted": 1,
+            "bonus": false,
+            "rejected": true,
+            "draft_seconds": 0.050340988993411884,
+            "target_seconds": 0.03202694399806205,
+            "sampling_seconds": 0.0013694250083062798,
+            "rollback_seconds": 0.0009567329980200157,
+            "round_seconds": 0.1914670199912507,
+            "target_cache": 94,
+            "draft_cache": 94
+          },
+          {
+            "accepted": 2,
+            "examined": 2,
+            "proposed": 2,
+            "emitted": 2,
+            "bonus": false,
+            "rejected": false,
+            "draft_seconds": 0.05277584699797444,
+            "target_seconds": 0.0336311840073904,
+            "sampling_seconds": 0.0010196650109719485,
+            "rollback_seconds": 6.371899507939816e-05,
+            "round_seconds": 0.1346869529952528,
+            "target_cache": 97,
+            "draft_cache": 96
+          }
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "cap": 7,
+      "response": [
+        1249,
+        8253,
+        1246,
+        1753,
+        53665,
+        3643,
+        1449
+      ],
+      "stats": {
+        "seconds": 0.4520832859998336,
+        "prefill_seconds": 0.06253928900696337,
+        "target_prefill_seconds": 0.03250506101176143,
+        "draft_prefill_seconds": 0.02993731599417515,
+        "decode_seconds": 0.38954399699287023,
+        "target_passes": 3,
+        "draft_passes": 8,
+        "prefill_target_passes": 1,
+        "prefill_draft_passes": 1,
+        "accepted": 6,
+        "examined": 6,
+        "proposed": 6,
+        "verifications": 2,
+        "eos": false,
+        "truncated": true,
+        "rounds": [
+          {
+            "accepted": 4,
+            "examined": 4,
+            "proposed": 4,
+            "emitted": 5,
+            "bonus": true,
+            "rejected": false,
+            "draft_seconds": 0.10244654699636158,
+            "target_seconds": 0.034821622000890784,
+            "sampling_seconds": 0.001486916997237131,
+            "rollback_seconds": 5.583500023931265e-05,
+            "round_seconds": 0.2533225899969693,
+            "target_cache": 98,
+            "draft_cache": 97
+          },
+          {
+            "accepted": 2,
+            "examined": 2,
+            "proposed": 2,
+            "emitted": 2,
+            "bonus": false,
+            "rejected": false,
+            "draft_seconds": 0.05372446199180558,
+            "target_seconds": 0.03157510700111743,
+            "sampling_seconds": 0.0009876160038402304,
+            "rollback_seconds": 5.208900256548077e-05,
+            "round_seconds": 0.13620019098743796,
+            "target_cache": 101,
+            "draft_cache": 100
+          }
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "cap": 1,
+      "response": [
+        1249
+      ],
+      "stats": {
+        "seconds": 0.1514359809953021,
+        "prefill_seconds": 0.05271415899915155,
+        "target_prefill_seconds": 0.028443984003388323,
+        "draft_prefill_seconds": 0.024192497003241442,
+        "decode_seconds": 0.09872182199615054,
+        "target_passes": 1,
+        "draft_passes": 2,
+        "prefill_target_passes": 1,
+        "prefill_draft_passes": 1,
+        "accepted": 1,
+        "examined": 1,
+        "proposed": 1,
+        "verifications": 1,
+        "eos": false,
+        "truncated": true,
+        "rounds": [
+          {
+            "accepted": 1,
+            "examined": 1,
+            "proposed": 1,
+            "emitted": 1,
+            "bonus": false,
+            "rejected": false,
+            "draft_seconds": 0.02278440399095416,
+            "target_seconds": 0.029676093996386044,
+            "sampling_seconds": 0.0008554830128559843,
+            "rollback_seconds": 6.680100341327488e-05,
+            "round_seconds": 0.09871189900150057,
+            "target_cache": 95,
+            "draft_cache": 94
+          }
+        ]
+      }
+    },
+    {
+      "case": "padding_mask",
+      "response": [
+        1249,
+        8253,
+        1246,
+        1753,
+        53665,
+        3643,
+        1449
+      ],
+      "stats": {
+        "seconds": 0.25765841999964323,
+        "prefill_seconds": 0.05131760898802895,
+        "target_prefill_seconds": 0.027462013997137547,
+        "draft_prefill_seconds": 0.023804611002560705,
+        "decode_seconds": 0.20634081101161428,
+        "target_passes": 2,
+        "draft_passes": 6,
+        "prefill_target_passes": 1,
+        "prefill_draft_passes": 1,
+        "accepted": 6,
+        "examined": 6,
+        "proposed": 6,
+        "verifications": 2,
+        "eos": false,
+        "truncated": true,
+        "rounds": [
+          {
+            "accepted": 4,
+            "examined": 4,
+            "proposed": 4,
+            "emitted": 5,
+            "bonus": true,
+            "rejected": false,
+            "draft_seconds": 0.09759793999546673,
+            "target_seconds": 0.029056251994916238,
+            "sampling_seconds": 0.0014874329935992137,
+            "rollback_seconds": 6.458700227085501e-05,
+            "round_seconds": 0.1282155189983314,
+            "target_cache": 98,
+            "draft_cache": 97
+          },
+          {
+            "accepted": 2,
+            "examined": 2,
+            "proposed": 2,
+            "emitted": 2,
+            "bonus": false,
+            "rejected": false,
+            "draft_seconds": 0.04850892299145926,
+            "target_seconds": 0.028550146002089605,
+            "sampling_seconds": 0.0009975610009860247,
+            "rollback_seconds": 4.6864995965734124e-05,
+            "round_seconds": 0.07811294999555685,
+            "target_cache": 101,
+            "draft_cache": 100
+          }
+        ]
+      }
+    },
+    {
+      "case": "full_acceptance",
+      "response": [
+        1249,
+        8253,
+        1246,
+        1753,
+        53665,
+        3643,
+        1449
+      ],
+      "stats": {
+        "seconds": 0.49588215300173033,
+        "prefill_seconds": 0.06788248600787483,
+        "target_prefill_seconds": 0.030147313009365462,
+        "draft_prefill_seconds": 0.03768264700192958,
+        "decode_seconds": 0.4279996669938555,
+        "target_passes": 3,
+        "draft_passes": 8,
+        "prefill_target_passes": 1,
+        "prefill_draft_passes": 1,
+        "accepted": 6,
+        "examined": 6,
+        "proposed": 6,
+        "verifications": 2,
+        "eos": false,
+        "truncated": true,
+        "rounds": [
+          {
+            "accepted": 4,
+            "examined": 4,
+            "proposed": 4,
+            "emitted": 5,
+            "bonus": true,
+            "rejected": false,
+            "draft_seconds": 0.11563422199105844,
+            "target_seconds": 0.03269102799822576,
+            "sampling_seconds": 0.0016873800050234422,
+            "rollback_seconds": 6.378500256687403e-05,
+            "round_seconds": 0.2742763720016228,
+            "target_cache": 98,
+            "draft_cache": 97
+          },
+          {
+            "accepted": 2,
+            "examined": 2,
+            "proposed": 2,
+            "emitted": 2,
+            "bonus": false,
+            "rejected": false,
+            "draft_seconds": 0.05741083099565003,
+            "target_seconds": 0.03687769400130492,
+            "sampling_seconds": 0.001094674997148104,
+            "rollback_seconds": 0.00010798699804581702,
+            "round_seconds": 0.15370255000016186,
+            "target_cache": 101,
+            "draft_cache": 100
+          }
+        ]
+      }
+    },
+    {
+      "case": "forced_eos",
+      "response": [
+        1249
+      ],
+      "stats": {
+        "seconds": 0.11890955100534484,
+        "prefill_seconds": 0.060074209002777934,
+        "target_prefill_seconds": 0.030250609997892752,
+        "draft_prefill_seconds": 0.029766029998427257,
+        "decode_seconds": 0.058835342002566904,
+        "target_passes": 1,
+        "draft_passes": 1,
+        "prefill_target_passes": 1,
+        "prefill_draft_passes": 1,
+        "accepted": 1,
+        "examined": 1,
+        "proposed": 1,
+        "verifications": 1,
+        "eos": true,
+        "truncated": false,
+        "rounds": [
+          {
+            "accepted": 1,
+            "examined": 1,
+            "proposed": 1,
+            "emitted": 1,
+            "bonus": false,
+            "rejected": false,
+            "draft_seconds": 0.028379547002259642,
+            "target_seconds": 0.02952309999091085,
+            "sampling_seconds": 0.0008595539984526113,
+            "rollback_seconds": 5.610298831015825e-05,
+            "round_seconds": 0.058828679990256205,
+            "target_cache": 95,
+            "draft_cache": 94
+          }
+        ]
+      }
+    }
+  ]
+}
