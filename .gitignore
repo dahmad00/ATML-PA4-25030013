@@ -1,2 +1,5 @@
 
 .git-backup/
+/Task2/outputs/cache_stats/retrieval.jsonl
+/Task2/outputs/logs/mqar_training.jsonl
+/Task2/outputs/predictions/mqar.jsonl

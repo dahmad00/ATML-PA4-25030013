@@ -1,0 +1,92 @@
+[
+  {
+    "policy": "hybrid",
+    "comparator": "full",
+    "paired_prompts": 180,
+    "accuracy_difference": -0.016666666666666666,
+    "ci_low": -0.03888888888888889,
+    "ci_high": 0.0,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "int4_channel",
+    "comparator": "full",
+    "paired_prompts": 180,
+    "accuracy_difference": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "int4_token",
+    "comparator": "full",
+    "paired_prompts": 180,
+    "accuracy_difference": -1.0,
+    "ci_low": -1.0,
+    "ci_high": -1.0,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "question",
+    "comparator": "full",
+    "paired_prompts": 180,
+    "accuracy_difference": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "sink_recent",
+    "comparator": "full",
+    "paired_prompts": 180,
+    "accuracy_difference": -0.6666666666666666,
+    "ci_low": -0.7333333333333333,
+    "ci_high": -0.5944444444444444,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "hybrid",
+    "comparator": "question",
+    "paired_prompts": 180,
+    "accuracy_difference": -0.016666666666666666,
+    "ci_low": -0.03888888888888889,
+    "ci_high": 0.0,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "hybrid",
+    "comparator": "int4_channel",
+    "paired_prompts": 180,
+    "accuracy_difference": -0.016666666666666666,
+    "ci_low": -0.03888888888888889,
+    "ci_high": 0.0,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "int4_channel",
+    "comparator": "int4_token",
+    "paired_prompts": 180,
+    "accuracy_difference": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "resamples": 2000,
+    "complete": true
+  },
+  {
+    "policy": "question",
+    "comparator": "sink_recent",
+    "paired_prompts": 180,
+    "accuracy_difference": 0.6666666666666666,
+    "ci_low": 0.5944444444444444,
+    "ci_high": 0.7333333333333333,
+    "resamples": 2000,
+    "complete": true
+  }
+]

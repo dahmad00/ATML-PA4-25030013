@@ -1,0 +1,422 @@
+[
+  {
+    "run": "dense_k4_mixed_s6304",
+    "architecture": "dense",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 117.4573082330171,
+    "peak_allocated_bytes": 186894848
+  },
+  {
+    "run": "dense_k4_mixed_s6305",
+    "architecture": "dense",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 108.17462785006501,
+    "peak_allocated_bytes": 186894848
+  },
+  {
+    "run": "dense_k4_mixed_s6306",
+    "architecture": "dense",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 108.66537534398958,
+    "peak_allocated_bytes": 186894848
+  },
+  {
+    "run": "dense_k8_mixed_s6304",
+    "architecture": "dense",
+    "train_k": 8,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 146.8348297069315,
+    "peak_allocated_bytes": 186897920
+  },
+  {
+    "run": "dense_k8_mixed_s6305",
+    "architecture": "dense",
+    "train_k": 8,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 139.05733450013213,
+    "peak_allocated_bytes": 186897920
+  },
+  {
+    "run": "dense_k8_mixed_s6306",
+    "architecture": "dense",
+    "train_k": 8,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 144.34502774709836,
+    "peak_allocated_bytes": 186897920
+  },
+  {
+    "run": "dense_k16_mixed_s6304",
+    "architecture": "dense",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 206.12402792088687,
+    "peak_allocated_bytes": 186904064
+  },
+  {
+    "run": "dense_k16_mixed_s6305",
+    "architecture": "dense",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 213.46536662685685,
+    "peak_allocated_bytes": 186904064
+  },
+  {
+    "run": "dense_k16_mixed_s6306",
+    "architecture": "dense",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 213.2368770649191,
+    "peak_allocated_bytes": 186904064
+  },
+  {
+    "run": "dense_k16_near_s6304",
+    "architecture": "dense",
+    "train_k": 16,
+    "train_regime": "near",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 119.1543952289503,
+    "peak_allocated_bytes": 186904064
+  },
+  {
+    "run": "dense_k16_near_s6305",
+    "architecture": "dense",
+    "train_k": 16,
+    "train_regime": "near",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 110.30319901695475,
+    "peak_allocated_bytes": 186904064
+  },
+  {
+    "run": "dense_k16_near_s6306",
+    "architecture": "dense",
+    "train_k": 16,
+    "train_regime": "near",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 119.79341587494127,
+    "peak_allocated_bytes": 186904064
+  },
+  {
+    "run": "window_k4_near_s6304",
+    "architecture": "window",
+    "train_k": 4,
+    "train_regime": "near",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 82.10271040303633,
+    "peak_allocated_bytes": 187419136
+  },
+  {
+    "run": "window_k4_near_s6305",
+    "architecture": "window",
+    "train_k": 4,
+    "train_regime": "near",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 83.6456057780888,
+    "peak_allocated_bytes": 187419136
+  },
+  {
+    "run": "window_k4_near_s6306",
+    "architecture": "window",
+    "train_k": 4,
+    "train_regime": "near",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 86.18139197886921,
+    "peak_allocated_bytes": 187419136
+  },
+  {
+    "run": "window_k8_near_s6304",
+    "architecture": "window",
+    "train_k": 8,
+    "train_regime": "near",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 99.87208334216848,
+    "peak_allocated_bytes": 187422208
+  },
+  {
+    "run": "window_k8_near_s6305",
+    "architecture": "window",
+    "train_k": 8,
+    "train_regime": "near",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 99.2279363621492,
+    "peak_allocated_bytes": 187422208
+  },
+  {
+    "run": "window_k8_near_s6306",
+    "architecture": "window",
+    "train_k": 8,
+    "train_regime": "near",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 97.84774544415995,
+    "peak_allocated_bytes": 187422208
+  },
+  {
+    "run": "window_k16_near_s6304",
+    "architecture": "window",
+    "train_k": 16,
+    "train_regime": "near",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 118.2628011489287,
+    "peak_allocated_bytes": 187428352
+  },
+  {
+    "run": "window_k16_near_s6305",
+    "architecture": "window",
+    "train_k": 16,
+    "train_regime": "near",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 118.64652331988327,
+    "peak_allocated_bytes": 187428352
+  },
+  {
+    "run": "window_k16_near_s6306",
+    "architecture": "window",
+    "train_k": 16,
+    "train_regime": "near",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 120.40829882398248,
+    "peak_allocated_bytes": 187428352
+  },
+  {
+    "run": "window_k16_mixed_s6304",
+    "architecture": "window",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 214.5966637309175,
+    "peak_allocated_bytes": 187428352
+  },
+  {
+    "run": "window_k16_mixed_s6305",
+    "architecture": "window",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 215.13090077694505,
+    "peak_allocated_bytes": 187428352
+  },
+  {
+    "run": "window_k16_mixed_s6306",
+    "architecture": "window",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 211.30525903287344,
+    "peak_allocated_bytes": 187428352
+  },
+  {
+    "run": "linear_k4_mixed_s6304",
+    "architecture": "linear",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 271.95888682291843,
+    "peak_allocated_bytes": 266848768
+  },
+  {
+    "run": "linear_k4_mixed_s6305",
+    "architecture": "linear",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 259.3412450950127,
+    "peak_allocated_bytes": 266848768
+  },
+  {
+    "run": "linear_k4_mixed_s6306",
+    "architecture": "linear",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 284.74640995892696,
+    "peak_allocated_bytes": 266848768
+  },
+  {
+    "run": "linear_k8_mixed_s6304",
+    "architecture": "linear",
+    "train_k": 8,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 305.5184487081133,
+    "peak_allocated_bytes": 266851840
+  },
+  {
+    "run": "linear_k8_mixed_s6305",
+    "architecture": "linear",
+    "train_k": 8,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 290.03486297582276,
+    "peak_allocated_bytes": 266851840
+  },
+  {
+    "run": "linear_k8_mixed_s6306",
+    "architecture": "linear",
+    "train_k": 8,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 295.21587562398054,
+    "peak_allocated_bytes": 266851840
+  },
+  {
+    "run": "linear_k16_mixed_s6304",
+    "architecture": "linear",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 368.1493318900466,
+    "peak_allocated_bytes": 266857984
+  },
+  {
+    "run": "linear_k16_mixed_s6305",
+    "architecture": "linear",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 365.7825647909194,
+    "peak_allocated_bytes": 266857984
+  },
+  {
+    "run": "linear_k16_mixed_s6306",
+    "architecture": "linear",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 366.89959185477346,
+    "peak_allocated_bytes": 266857984
+  },
+  {
+    "run": "dilated_k4_mixed_s6304",
+    "architecture": "dilated",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 111.5453496540431,
+    "peak_allocated_bytes": 188992000
+  },
+  {
+    "run": "dilated_k4_mixed_s6305",
+    "architecture": "dilated",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 111.39109397795983,
+    "peak_allocated_bytes": 188992000
+  },
+  {
+    "run": "dilated_k4_mixed_s6306",
+    "architecture": "dilated",
+    "train_k": 4,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 109.83018882200122,
+    "peak_allocated_bytes": 188992000
+  },
+  {
+    "run": "dilated_k16_mixed_s6304",
+    "architecture": "dilated",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 216.41171198803931,
+    "peak_allocated_bytes": 189001216
+  },
+  {
+    "run": "dilated_k16_mixed_s6305",
+    "architecture": "dilated",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 216.77699841489084,
+    "peak_allocated_bytes": 189001216
+  },
+  {
+    "run": "dilated_k16_mixed_s6306",
+    "architecture": "dilated",
+    "train_k": 16,
+    "train_regime": "mixed",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 217.19921966991387,
+    "peak_allocated_bytes": 189001216
+  },
+  {
+    "run": "intervention_k16_curriculum_s6304",
+    "architecture": "intervention",
+    "train_k": 16,
+    "train_regime": "curriculum",
+    "seed": 6304,
+    "parameters": 437824,
+    "seconds": 345.737611934077,
+    "peak_allocated_bytes": 266857984
+  },
+  {
+    "run": "intervention_k16_curriculum_s6305",
+    "architecture": "intervention",
+    "train_k": 16,
+    "train_regime": "curriculum",
+    "seed": 6305,
+    "parameters": 437824,
+    "seconds": 358.7449642070569,
+    "peak_allocated_bytes": 266857984
+  },
+  {
+    "run": "intervention_k16_curriculum_s6306",
+    "architecture": "intervention",
+    "train_k": 16,
+    "train_regime": "curriculum",
+    "seed": 6306,
+    "parameters": 437824,
+    "seconds": 358.4289796689991,
+    "peak_allocated_bytes": 266857984
+  }
+]

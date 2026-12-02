@@ -1,0 +1,119 @@
+{
+  "python": "3.11.10",
+  "pytorch": "2.7.1+cu128",
+  "transformers": "4.57.1",
+  "huggingface_hub": "0.36.2",
+  "cuda": "12.8",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "config": {
+    "seed": 6304,
+    "device": "cuda",
+    "data": {
+      "root": "../atml-pa4-datasets",
+      "mqar_generator": "scripts/mqar_generator.py",
+      "mqar_callable": "make_example",
+      "split_seeds": null,
+      "retrieval": "data/kv_retrieval/kv_retrieval_cases.jsonl.gz",
+      "retrieval_fields": {
+        "prompt": "user_text",
+        "question": null,
+        "answer": "code",
+        "evidence_spans": null,
+        "id": null,
+        "context_length": "target_tokens",
+        "evidence_location": "position",
+        "distractors": null
+      },
+      "prompt_template": "{context}\n\n{question}",
+      "evidence_unit": "char",
+      "dev_examples": 256,
+      "test_examples": 1024
+    },
+    "attention": {
+      "batch": 2,
+      "heads": 4,
+      "head_dim": 64,
+      "lengths": [
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192
+      ],
+      "dtypes": [
+        "float16",
+        "float32"
+      ],
+      "tiles": [
+        64,
+        128,
+        256
+      ],
+      "reference_max_length": 2048,
+      "warmup": 3,
+      "repetitions": 10
+    },
+    "model": {
+      "vocab": 256,
+      "length": 256,
+      "width": 128,
+      "layers": 2,
+      "heads": 4,
+      "mlp_multiplier": 4,
+      "window": 64,
+      "dilation": 4,
+      "linear_chunk": 32
+    },
+    "training": {
+      "seeds": [
+        6304,
+        6305,
+        6306
+      ],
+      "batch": 32,
+      "updates": 4500,
+      "warmup": 200,
+      "lr": 0.0008,
+      "final_lr_fraction": 0.15,
+      "weight_decay": 0.01,
+      "clip": 1.0,
+      "eval_updates": [
+        500,
+        1000,
+        1500,
+        2000,
+        3000,
+        4500
+      ],
+      "precision": "float32",
+      "intervention_updates": 1500,
+      "inference_lengths": [
+        256,
+        1024,
+        4096,
+        8192
+      ]
+    },
+    "cache": {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "main",
+      "group": 64,
+      "sinks": 8,
+      "recent": 64,
+      "max_new_tokens": 32,
+      "benchmark_batches": [
+        1,
+        8
+      ],
+      "benchmark_lengths": [
+        2048,
+        4096
+      ],
+      "bootstrap_resamples": 2000,
+      "validation_atol": 0.125,
+      "validation_rtol": 0.02
+    }
+  }
+}

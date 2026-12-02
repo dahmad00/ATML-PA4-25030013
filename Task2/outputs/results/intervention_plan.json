@@ -1,0 +1,12 @@
+{
+  "first_regime": "far",
+  "warm_updates": 1500,
+  "development_accuracy": {
+    "near": 0.5387369791666666,
+    "far": 0.5499674479166666
+  },
+  "comparator": "linear K16 mixed",
+  "prediction": "Starting on the easier development regime will improve early associative binding and mixed/far generalization at equal state and parameter budget.",
+  "extra_state_bytes": 0,
+  "parameter_change": 0
+}

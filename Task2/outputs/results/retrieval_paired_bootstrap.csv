@@ -1,0 +1,10 @@
+policy,comparator,paired_prompts,accuracy_difference,ci_low,ci_high,resamples,complete
+hybrid,full,180,-0.016666666666666666,-0.03888888888888889,0.0,2000,True
+int4_channel,full,180,0.0,0.0,0.0,2000,True
+int4_token,full,180,-1.0,-1.0,-1.0,2000,True
+question,full,180,0.0,0.0,0.0,2000,True
+sink_recent,full,180,-0.6666666666666666,-0.7333333333333333,-0.5944444444444444,2000,True
+hybrid,question,180,-0.016666666666666666,-0.03888888888888889,0.0,2000,True
+hybrid,int4_channel,180,-0.016666666666666666,-0.03888888888888889,0.0,2000,True
+int4_channel,int4_token,180,1.0,1.0,1.0,2000,True
+question,sink_recent,180,0.6666666666666666,0.5944444444444444,0.7333333333333333,2000,True

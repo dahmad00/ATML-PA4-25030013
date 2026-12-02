@@ -1,0 +1,128 @@
+{
+  "split": {
+    "max_abs": 0.02734375,
+    "rmse": 0.0060524968430399895,
+    "relative_l2": 0.0014804932288825512
+  },
+  "finite": true,
+  "tokens": [
+    {
+      "step": 0,
+      "token": 279,
+      "reference": 279,
+      "error": {
+        "max_abs": 0.0234375,
+        "rmse": 0.004975530318915844,
+        "relative_l2": 0.0012495077680796385
+      }
+    },
+    {
+      "step": 1,
+      "token": 2629,
+      "reference": 2629,
+      "error": {
+        "max_abs": 0.0216064453125,
+        "rmse": 0.0041168322786688805,
+        "relative_l2": 0.0010063439840450883
+      }
+    },
+    {
+      "step": 2,
+      "token": 315,
+      "reference": 315,
+      "error": {
+        "max_abs": 0.0234375,
+        "rmse": 0.005578866694122553,
+        "relative_l2": 0.0013083616504445672
+      }
+    },
+    {
+      "step": 3,
+      "token": 279,
+      "reference": 279,
+      "error": {
+        "max_abs": 0.0234375,
+        "rmse": 0.005822999868541956,
+        "relative_l2": 0.0015189279802143574
+      }
+    },
+    {
+      "step": 4,
+      "token": 3681,
+      "reference": 3681,
+      "error": {
+        "max_abs": 0.0279541015625,
+        "rmse": 0.007968097925186157,
+        "relative_l2": 0.0021398584358394146
+      }
+    },
+    {
+      "step": 5,
+      "token": 1378,
+      "reference": 1378,
+      "error": {
+        "max_abs": 0.01953125,
+        "rmse": 0.004853084217756987,
+        "relative_l2": 0.0013886460801586509
+      }
+    },
+    {
+      "step": 6,
+      "token": 5109,
+      "reference": 5109,
+      "error": {
+        "max_abs": 0.0234375,
+        "rmse": 0.004834490828216076,
+        "relative_l2": 0.0013414430432021618
+      }
+    },
+    {
+      "step": 7,
+      "token": 13,
+      "reference": 13,
+      "error": {
+        "max_abs": 0.03515625,
+        "rmse": 0.008059325627982616,
+        "relative_l2": 0.0021545039489865303
+      }
+    }
+  ],
+  "packed_checks": [
+    {
+      "policy": "full",
+      "initial_bytes": 1049600,
+      "budget": 295936,
+      "live_bytes": 1115136
+    },
+    {
+      "policy": "sink_recent",
+      "initial_bytes": 295036,
+      "budget": 295936,
+      "live_bytes": 360572
+    },
+    {
+      "policy": "question",
+      "initial_bytes": 295036,
+      "budget": 295936,
+      "live_bytes": 360572
+    },
+    {
+      "policy": "int4_token",
+      "initial_bytes": 295936,
+      "budget": 295936,
+      "live_bytes": 314368
+    },
+    {
+      "policy": "int4_channel",
+      "initial_bytes": 295936,
+      "budget": 295936,
+      "live_bytes": 314368
+    },
+    {
+      "policy": "hybrid",
+      "initial_bytes": 275972,
+      "budget": 295936,
+      "live_bytes": 286212
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "generator": "../atml-pa4-datasets/scripts/mqar_generator.py",
+  "sha256": "af69fe1cfd03a63ddbe2cc5844691bff138f06206bd94e8c7cb7aad93c727d08",
+  "callable": "make_example",
+  "signature": "(split: str, k: int, regime: str, index: int) -> Dict",
+  "split_seeds": {
+    "train": null,
+    "dev": null,
+    "test": null
+  },
+  "stream": "batch generator uses supplied seed at start=0; later batches/single examples use SeedSequence([split_seed,K,regime_index,start_or_index])",
+  "invariants": "passed sampled train/dev/test examples; far distances vary and include nonmultiples of four"
+}
